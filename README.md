@@ -12,7 +12,7 @@
 
 ## 从源码构建
 
-准备 Node.js 22 或更新版本、解压后的 Zig 0.15.2 官方发行包、zlib 1.3.1 源码，以及原版游戏目录。构建命令使用 Windows 路径示例，可在命令提示符中执行。
+准备 Node.js 22 或更新版本、解压后的 Zig 0.15.2 官方发行包、zlib 1.3.1 源码，以及原版游戏目录。仓库已包含完整的[简体中文词表](translations/zh-CN.json)，可直接用于构建。构建命令使用 Windows 路径示例，可在命令提示符中执行。
 
 ```cmd
 node tools/build.cjs --game "C:\Games\SkyDrift" --translations "translations\zh-CN.json" --zig "C:\Dev\zig\zig.exe" --zlib "C:\Dev\zlib-1.3.1"
@@ -20,15 +20,15 @@ node tools/build.cjs --game "C:\Games\SkyDrift" --translations "translations\zh-
 
 `build/SkyDrift-Tool.exe` 是生成的 32 位 Win32 程序，可以直接复制到游戏目录。构建脚本校验并读取 `exports` 下的六个原版 `.exp` 资源，生成嵌入程序的补丁数据。支持的原版校验值在 [`tools/archives.json`](tools/archives.json)。
 
-### 准备词表
+### 修改译文
 
-用下面的命令从自己的游戏文件导出词表模板，然后填写 `zh`。留空的条目沿用原文。`%name%` 这一类占位符须保留原样。
+编辑词表条目中的 `zh` 即可修改译文。留空的条目沿用原文。`%name%` 这一类占位符须保留原样。新增汉字时，构建器会报告附带字形中缺少的字符。
+
+需要对照英文原文时，可从自己的游戏文件导出词表模板。
 
 ```cmd
-node tools/text.cjs export "C:\Games\SkyDrift" "translations\zh-CN.json"
+node tools/text.cjs export "C:\Games\SkyDrift" "translations\template.json"
 ```
-
-[`translations/example.json`](translations/example.json) 演示了可以直接用于构建的 `key` 和 `zh` 字段。源码包包含示例词表和三种字重的字形数据。完整词表、原版游戏资源、生成的补丁均由构建者提供或生成。新增汉字时，构建器会报告附带字形中缺少的字符。
 
 ## 项目结构
 
@@ -37,7 +37,7 @@ node tools/text.cjs export "C:\Games\SkyDrift" "translations\zh-CN.json"
 | `src/` | Win32 界面、资源校验、备份及还原 |
 | `tools/` | 词表导出、TACH 和 Scaleform 字体处理、补丁生成和编译 |
 | `assets/glyphs/` | 简体中文字形轮廓与字宽 |
-| `translations/` | 构建输入的示例 |
+| `translations/` | 完整简体中文词表 |
 
 ## 许可
 

@@ -1,0 +1,5538 @@
+[
+  {
+    "key": "store_01",
+    "zh": "SkyDrift 是一款街机风格的飞行竞速游戏。规则很简单：超不过去，就把对手打下来！"
+  },
+  {
+    "key": "store_dlc1",
+    "zh": "这款免费 DLC 带来两架全新飞机和八款涂装。驾驶全新的原型机，体验更多飞行乐趣！"
+  },
+  {
+    "key": "store_dlc2",
+    "zh": "全新竞技场模式现已登场！在死斗和团队死斗中一展身手，证明谁才是 SkyDrift 最强飞行员！"
+  },
+  {
+    "key": "not_as01",
+    "zh": "SkyDrift 会在特定时机自动保存进度。看到下方动画图标时，请勿关闭设备。"
+  },
+  {
+    "key": "not_gs01",
+    "zh": "正在保存内容，请勿关闭主机。"
+  },
+  {
+    "key": "not_gs02",
+    "zh": "正在保存……"
+  },
+  {
+    "key": "not_lg01",
+    "zh": "正在加载，请稍候……"
+  },
+  {
+    "key": "not_con01",
+    "zh": "按\"BUTTON\"继续"
+  },
+  {
+    "key": "not_con02",
+    "zh": "继续"
+  },
+  {
+    "key": "not_ok",
+    "zh": "确定"
+  },
+  {
+    "key": "not_con04",
+    "zh": "确认"
+  },
+  {
+    "key": "not_canc01",
+    "zh": "取消"
+  },
+  {
+    "key": "not_back01",
+    "zh": "返回"
+  },
+  {
+    "key": "not_y01",
+    "zh": "是"
+  },
+  {
+    "key": "not_n01",
+    "zh": "否"
+  },
+  {
+    "key": "not_pushbut_01",
+    "zh": "按下\"BUTTON\""
+  },
+  {
+    "key": "not_photwarn01",
+    "zh": "光敏性癫痫警告\n\n\n\n\n极少数人在看到某些图像时可能发作，包括电子游戏中的闪光或图案。即使没有癫痫或发作史，也可能在观看电子游戏时出现此前未确诊的光敏性癫痫发作。\n\n发作症状包括头晕、视力异常、眼部或面部抽搐、手脚痉挛或抖动、方向感丧失、意识混乱或短暂失去知觉。发作还可能导致昏厥或抽搐，使人跌倒或撞到附近物体而受伤。\n\n如出现上述任何症状，请立即停止游戏并就医。\n采取以下措施有助于降低风险：\n\n    * 在光线充足的房间内游玩\n    * 困倦或疲劳时请勿游玩\n\n如果你或家人有癫痫或发作史，请在游玩前咨询医生。"
+  },
+  {
+    "key": "fe_menp_playgame",
+    "zh": "开始游戏"
+  },
+  {
+    "key": "fe_menp_playgame_subt",
+    "zh": "开始单人或多人游戏"
+  },
+  {
+    "key": "fe_menp_unlockfull",
+    "zh": "解锁完整版"
+  },
+  {
+    "key": "fe_menp_unlockfull_subt",
+    "zh": "购买完整版。即将打开 Steam 商店。"
+  },
+  {
+    "key": "fe_menp_dlc",
+    "zh": "下载内容"
+  },
+  {
+    "key": "fe_menp_dlc_subt",
+    "zh": "查看可下载内容。即将打开 Steam 商店。"
+  },
+  {
+    "key": "fe_menp_leaderboard",
+    "zh": "排行榜"
+  },
+  {
+    "key": "fe_menp_leaderboard_subt",
+    "zh": "查看排行榜。"
+  },
+  {
+    "key": "fe_menp_achievements",
+    "zh": "成就"
+  },
+  {
+    "key": "fe_menp_achievements_subt",
+    "zh": "查看你的成就。"
+  },
+  {
+    "key": "fe_menp_extras_subt",
+    "zh": "查看已解锁的徽章、奖牌、飞机和涂装等内容。"
+  },
+  {
+    "key": "fe_menp_helpandoptions",
+    "zh": "帮助与选项"
+  },
+  {
+    "key": "fe_menp_helpandoptions_subt",
+    "zh": "查看操作说明、设置和玩法说明。"
+  },
+  {
+    "key": "fe_menp_exitgame",
+    "zh": "退出游戏"
+  },
+  {
+    "key": "fe_menp_exitgame_subt",
+    "zh": "退出到 Windows 桌面。"
+  },
+  {
+    "key": "fe_menp_campaign",
+    "zh": "单人战役"
+  },
+  {
+    "key": "fe_menp_campaign_subt",
+    "zh": "在单人模式中与电脑对手竞速，挑战最高分。"
+  },
+  {
+    "key": "fe_menp_multiplayer",
+    "zh": "多人游戏"
+  },
+  {
+    "key": "fe_menp_multiplayer_subt",
+    "zh": "通过 Steam 与好友或其他玩家在线竞速。"
+  },
+  {
+    "key": "fe_menp_backtomain",
+    "zh": "返回主菜单"
+  },
+  {
+    "key": "fe_menp_backtomain_subt",
+    "zh": "返回主菜单。"
+  },
+  {
+    "key": "not_rettomm01",
+    "zh": "要返回主菜单吗？"
+  },
+  {
+    "key": "unl_mess_stage_01",
+    "zh": "至少完成 %UNL_EVENTNR_NEEDED% 场赛事才能解锁此阶段。"
+  },
+  {
+    "key": "unl_mess_ev_01",
+    "zh": "完成第 %UNL_NEEDED_STAGENUMBER% 阶段才能解锁此赛事。"
+  },
+  {
+    "key": "ev_sel_01",
+    "zh": "选择要开始的赛事"
+  },
+  {
+    "key": "plane_sel_01",
+    "zh": "选择飞机"
+  },
+  {
+    "key": "plane_sel_inst_01",
+    "zh": "飞机"
+  },
+  {
+    "key": "skin_sel_inst_01",
+    "zh": "更换涂装"
+  },
+  {
+    "key": "fe_helpop_howtoplay",
+    "zh": "玩法说明"
+  },
+  {
+    "key": "fe_helpop_howtoplay_subt",
+    "zh": "查看游戏规则和技巧"
+  },
+  {
+    "key": "fe_helpop_controls",
+    "zh": "操作说明"
+  },
+  {
+    "key": "fe_helpop_controls_subt",
+    "zh": "查看游戏操作"
+  },
+  {
+    "key": "fe_contr_mousesense",
+    "zh": "鼠标灵敏度"
+  },
+  {
+    "key": "fe_contr_preferred",
+    "zh": "选择偏好的操作方式"
+  },
+  {
+    "key": "fe_contr_controller",
+    "zh": "手柄"
+  },
+  {
+    "key": "fe_contr_mouseandkey",
+    "zh": "键盘与鼠标"
+  },
+  {
+    "key": "fe_contr_binding",
+    "zh": "查看按键绑定"
+  },
+  {
+    "key": "fe_contr_change",
+    "zh": "更改"
+  },
+  {
+    "key": "fe_contr_boost",
+    "zh": "喷射加速"
+  },
+  {
+    "key": "fe_contr_convert",
+    "zh": "将道具转为喷射能量"
+  },
+  {
+    "key": "fe_contr_usepowerup",
+    "zh": "使用道具"
+  },
+  {
+    "key": "fe_contr_lookback",
+    "zh": "向后看"
+  },
+  {
+    "key": "fe_contr_turn",
+    "zh": "转向与俯仰"
+  },
+  {
+    "key": "fe_contr_menu",
+    "zh": "菜单"
+  },
+  {
+    "key": "fe_contr_changepowerup",
+    "zh": "切换道具"
+  },
+  {
+    "key": "fe_contr_rb",
+    "zh": "不适用（选择飞机？）"
+  },
+  {
+    "key": "fe_contr_brake",
+    "zh": "刹车"
+  },
+  {
+    "key": "fe_contr_accelerate",
+    "zh": "加速"
+  },
+  {
+    "key": "fe_contr_knife",
+    "zh": "侧身飞行"
+  },
+  {
+    "key": "fe_contr_layout",
+    "zh": "操作布局"
+  },
+  {
+    "key": "fe_contr_invertpitch",
+    "zh": "反转俯仰"
+  },
+  {
+    "key": "fe_helpop_settings",
+    "zh": "设置"
+  },
+  {
+    "key": "fe_helpop_settings_subt",
+    "zh": "调整声音和画面设置"
+  },
+  {
+    "key": "fe_sett_vol_master",
+    "zh": "主音量"
+  },
+  {
+    "key": "fe_sett_vol_sfx",
+    "zh": "音效音量"
+  },
+  {
+    "key": "fe_sett_vol_music",
+    "zh": "音乐音量"
+  },
+  {
+    "key": "fe_sett_vol_vo",
+    "zh": "语音音量"
+  },
+  {
+    "key": "fe_sett_gamma",
+    "zh": "伽马"
+  },
+  {
+    "key": "fe_sett_gamma_slider",
+    "zh": "调整伽马值，直到黑白两条之间的九条灰色都清晰可见。"
+  },
+  {
+    "key": "fe_sett_subtitles",
+    "zh": "字幕"
+  },
+  {
+    "key": "fe_sett_on01",
+    "zh": "开启"
+  },
+  {
+    "key": "fe_sett_off01",
+    "zh": "关闭"
+  },
+  {
+    "key": "fe_sett_gfx_res",
+    "zh": "分辨率"
+  },
+  {
+    "key": "fe_sett_gfx_detail",
+    "zh": "画面细节"
+  },
+  {
+    "key": "fe_helpop_credits",
+    "zh": "制作人员"
+  },
+  {
+    "key": "fe_helpop_credits_subt",
+    "zh": "查看制作人员名单"
+  },
+  {
+    "key": "not_unlgame_01",
+    "zh": "解锁完整版"
+  },
+  {
+    "key": "not_unlgame_redir_01",
+    "zh": "即将打开 Steam 商店。"
+  },
+  {
+    "key": "not_exit_01",
+    "zh": "要退出 SkyDrift 吗？"
+  },
+  {
+    "key": "fe_leaderboard_pageup",
+    "zh": "上一页"
+  },
+  {
+    "key": "fe_leaderboard_pagedown",
+    "zh": "下一页"
+  },
+  {
+    "key": "fe_leaderboard_monthly",
+    "zh": "月榜"
+  },
+  {
+    "key": "fe_leaderboard_alltime",
+    "zh": "总榜"
+  },
+  {
+    "key": "fe_leaderboard_rank",
+    "zh": "排名"
+  },
+  {
+    "key": "fe_leaderboard_plane",
+    "zh": "飞机"
+  },
+  {
+    "key": "fe_leaderboard_friends",
+    "zh": "好友"
+  },
+  {
+    "key": "fe_leaderboard_overall",
+    "zh": "总排行"
+  },
+  {
+    "key": "fe_leaderboard_myscore",
+    "zh": "我的成绩"
+  },
+  {
+    "key": "fe_leaderboard_time",
+    "zh": "时间"
+  },
+  {
+    "key": "fe_leaderboard_score",
+    "zh": "得分"
+  },
+  {
+    "key": "fe_leaderboard_profile",
+    "zh": "查看 Steam 个人资料"
+  },
+  {
+    "key": "ig_hud_lap",
+    "zh": "圈数"
+  },
+  {
+    "key": "ig_hud_pos",
+    "zh": "名次"
+  },
+  {
+    "key": "ig_hud_position",
+    "zh": "名次"
+  },
+  {
+    "key": "ig_hud_incoming_01",
+    "zh": "来袭！"
+  },
+  {
+    "key": "ig_menu_pause",
+    "zh": "暂停菜单"
+  },
+  {
+    "key": "ig_menu_resume",
+    "zh": "继续游戏"
+  },
+  {
+    "key": "ig_menu_startmulti",
+    "zh": "开始多人游戏"
+  },
+  {
+    "key": "ig_menu_helpandoptions",
+    "zh": "帮助与选项"
+  },
+  {
+    "key": "ig_menu_restart",
+    "zh": "重新开始赛事"
+  },
+  {
+    "key": "ig_menu_quittocampaign",
+    "zh": "返回战役菜单"
+  },
+  {
+    "key": "not_exittocamp_01",
+    "zh": "要返回战役菜单吗？未保存的进度将会丢失。"
+  },
+  {
+    "key": "ig_eval_00",
+    "zh": "结算"
+  },
+  {
+    "key": "ig_eval_finished",
+    "zh": "已完成"
+  },
+  {
+    "key": "ig_eval_position",
+    "zh": "名次"
+  },
+  {
+    "key": "ig_eval_playerlevel",
+    "zh": "玩家等级"
+  },
+  {
+    "key": "ig_eval_plane",
+    "zh": "飞机"
+  },
+  {
+    "key": "ig_eval_results",
+    "zh": "比赛结果"
+  },
+  {
+    "key": "ig_eval_score",
+    "zh": "得分"
+  },
+  {
+    "key": "ig_eval_kills",
+    "zh": "击落"
+  },
+  {
+    "key": "ig_eval_deaths",
+    "zh": "被击落"
+  },
+  {
+    "key": "ig_eval_connection",
+    "zh": "延迟 / 连接"
+  },
+  {
+    "key": "ig_eval_awards",
+    "zh": "游戏奖励"
+  },
+  {
+    "key": "ig_eval_det_00",
+    "zh": "详细统计"
+  },
+  {
+    "key": "ig_eval_det_fastestlap",
+    "zh": "最快单圈"
+  },
+  {
+    "key": "ig_eval_det_favoritepowerup",
+    "zh": "最常用道具"
+  },
+  {
+    "key": "ig_eval_det_averagespeed",
+    "zh": "平均速度"
+  },
+  {
+    "key": "ig_eval_det_timeinlead",
+    "zh": "领跑时间"
+  },
+  {
+    "key": "ig_eval_det_powerupsused",
+    "zh": "已使用道具"
+  },
+  {
+    "key": "ig_eval_det_powerupsconverted",
+    "zh": "已转换道具"
+  },
+  {
+    "key": "ig_eval_det_boostused",
+    "zh": "已消耗喷射能量"
+  },
+  {
+    "key": "ig_eval_det_highestspeed",
+    "zh": "最高速度"
+  },
+  {
+    "key": "ig_eval_det_ringspassed",
+    "zh": "穿过的加速环"
+  },
+  {
+    "key": "ig_eval_det_sonicbooms",
+    "zh": "音爆次数"
+  },
+  {
+    "key": "ig_eval_det_totalhug",
+    "zh": "贴近飞行总距离"
+  },
+  {
+    "key": "ig_eval_det_countdownovertakes",
+    "zh": "淘汰倒计时超越次数"
+  },
+  {
+    "key": "ig_eval_det_favoritetarget",
+    "zh": "最常攻击的目标"
+  },
+  {
+    "key": "ig_eval_det_nemesis",
+    "zh": "宿敌"
+  },
+  {
+    "key": "ig_eval_det_longestkillstreak",
+    "zh": "最长连杀"
+  },
+  {
+    "key": "ig_eval_det_killtodeath",
+    "zh": "击落 / 被击落比"
+  },
+  {
+    "key": "ig_eval_det_totaldamagedealt",
+    "zh": "伤害总量"
+  },
+  {
+    "key": "ig_eval_det_chasetodeath",
+    "zh": "追击至击落"
+  },
+  {
+    "key": "ig_eval_det_killassist",
+    "zh": "助攻"
+  },
+  {
+    "key": "ig_eval_det_defensivesupports",
+    "zh": "防御支援"
+  },
+  {
+    "key": "ig_eval_det_stuntscore",
+    "zh": "特技得分"
+  },
+  {
+    "key": "ig_eval_det_powerupscore",
+    "zh": "道具得分"
+  },
+  {
+    "key": "ig_eval_det_eventbonus",
+    "zh": "赛事奖励"
+  },
+  {
+    "key": "ig_eval_det_badgebonus",
+    "zh": "徽章奖励"
+  },
+  {
+    "key": "ig_eval_det_totalxp",
+    "zh": "总经验值与等级"
+  },
+  {
+    "key": "ig_eval_det_xpneeded",
+    "zh": "升到下一级所需经验值"
+  },
+  {
+    "key": "ig_event_repl_01",
+    "zh": "重赛"
+  },
+  {
+    "key": "ig_event_next_01",
+    "zh": "下一场赛事"
+  },
+  {
+    "key": "ig_exittocamp_01",
+    "zh": "战役菜单"
+  },
+  {
+    "key": "fe_multi_quickgame",
+    "zh": "快速比赛"
+  },
+  {
+    "key": "fe_multi_quickgame_subt",
+    "zh": "直接开始在线比赛。"
+  },
+  {
+    "key": "fe_multi_findgame",
+    "zh": "查找比赛"
+  },
+  {
+    "key": "fe_multi_findgame_subt",
+    "zh": "选择模式和赛道，搜索已创建的在线比赛。"
+  },
+  {
+    "key": "fe_multi_creategame",
+    "zh": "使用自定义设置创建比赛。"
+  },
+  {
+    "key": "fe_multi_cust_select_gamemode",
+    "zh": "选择游戏模式"
+  },
+  {
+    "key": "fe_multi_cust_select_arena",
+    "zh": "选择竞技场"
+  },
+  {
+    "key": "fe_multi_cust_select_track",
+    "zh": "选择赛道"
+  },
+  {
+    "key": "fe_gamemodes_pr",
+    "zh": "道具竞速"
+  },
+  {
+    "key": "fe_gamemodes_sr",
+    "zh": "极速竞速"
+  },
+  {
+    "key": "fe_gamemodes_sur",
+    "zh": "生存淘汰"
+  },
+  {
+    "key": "fe_gamemodes_dm",
+    "zh": "死斗"
+  },
+  {
+    "key": "fe_gamemodes_tdm",
+    "zh": "团队死斗"
+  },
+  {
+    "key": "fe_multi_inv_01_subt",
+    "zh": "邀请好友加入比赛"
+  },
+  {
+    "key": "fe_campaign",
+    "zh": "单人战役"
+  },
+  {
+    "key": "ig_backto_lobby",
+    "zh": "返回大厅"
+  },
+  {
+    "key": "ig_quitmulti",
+    "zh": "退出多人游戏"
+  },
+  {
+    "key": "ig_nextisland",
+    "zh": "飞往下一座岛屿"
+  },
+  {
+    "key": "ig_replay_multi",
+    "zh": "重赛多人赛事"
+  },
+  {
+    "key": "ig_next_multi",
+    "zh": "下一场多人赛事"
+  },
+  {
+    "key": "fe_private",
+    "zh": "私人"
+  },
+  {
+    "key": "fe_public",
+    "zh": "公开"
+  },
+  {
+    "key": "not_netw_host_err_01",
+    "zh": "主机已离开。"
+  },
+  {
+    "key": "not_netw_full_01",
+    "zh": "大厅已满，无法加入。"
+  },
+  {
+    "key": "not_netw_fullpub_01",
+    "zh": "比赛已无公开席位，无法加入。"
+  },
+  {
+    "key": "not_join_01",
+    "zh": "%PLAYERNAME% 加入了比赛。"
+  },
+  {
+    "key": "not_search_01",
+    "zh": "正在搜索比赛，请稍候……"
+  },
+  {
+    "key": "not_start_01",
+    "zh": "比赛即将开始，请准备！"
+  },
+  {
+    "key": "not_vote_start_01",
+    "zh": "投票选择下一场赛事！"
+  },
+  {
+    "key": "not_vote_end_01",
+    "zh": "投票结束。"
+  },
+  {
+    "key": "not_vote_result_01",
+    "zh": "投票结果："
+  },
+  {
+    "key": "not_interm_01",
+    "zh": "中场休息……"
+  },
+  {
+    "key": "not_join_inprog_01",
+    "zh": "玩家正在加入……"
+  },
+  {
+    "key": "fe_howto_rules_00",
+    "zh": "规则"
+  },
+  {
+    "key": "fe_howto_rules_subt",
+    "zh": "查看各游戏模式的规则"
+  },
+  {
+    "key": "fe_howto_rules_pr",
+    "zh": "拾取并使用道具，抢占领先位置。最先冲过终点线的飞行员获胜！"
+  },
+  {
+    "key": "fe_howto_rules_sr",
+    "zh": "穿过加速环来提升速度，最先冲过终点线即获胜！"
+  },
+  {
+    "key": "fe_howto_rules_sur",
+    "zh": "每次倒计时归零时，最后一名会被淘汰。撑过最后一轮即获胜！"
+  },
+  {
+    "key": "fe_howto_rules_dm",
+    "zh": "赛事结束时，得分最高的玩家获胜。"
+  },
+  {
+    "key": "fe_howto_rules_tdm",
+    "zh": "击落敌方玩家即可为队伍得分，得分更高的队伍获胜。使用维修或护盾时，也会惠及附近队友。"
+  },
+  {
+    "key": "fe_desc_gm_pr_01",
+    "zh": "道具竞速"
+  },
+  {
+    "key": "fe_desc_gm_pr_02",
+    "zh": "道具竞速最能体现 SkyDrift 的特色。沿赛道飞行，用道具拖慢对手。超不过去，就把对手打下来。用尽一切手段夺取胜利！"
+  },
+  {
+    "key": "fe_desc_gm_sr_01",
+    "zh": "极速竞速"
+  },
+  {
+    "key": "fe_desc_gm_sr_02",
+    "zh": "这场比赛没有武器。尽可能多地穿过加速环，甩开对手！"
+  },
+  {
+    "key": "fe_desc_gm_su_01",
+    "zh": "生存淘汰"
+  },
+  {
+    "key": "fe_desc_gm_su_02",
+    "zh": "别掉到最后一名，否则就会被淘汰。赢下最后一轮即获胜！"
+  },
+  {
+    "key": "fe_desc_gm_dm_01",
+    "zh": "死斗"
+  },
+  {
+    "key": "fe_desc_gm_dm_02",
+    "zh": "利用竞技场的道具获取尽可能多的分数，赢下比赛！"
+  },
+  {
+    "key": "fe_desc_gm_tdm_01",
+    "zh": "团队死斗"
+  },
+  {
+    "key": "fe_desc_gm_tdm_02",
+    "zh": "团队配合至关重要。互相掩护，一起击落敌人！"
+  },
+  {
+    "key": "fe_desc_gm_ff_01",
+    "zh": "自由飞行"
+  },
+  {
+    "key": "fe_desc_gm_ff_02",
+    "zh": "多人赛事结束后，可以投票选择下一场赛事并更换飞机。下一场将在 %FREEFLIGHT_LENGTH% 秒后开始。"
+  },
+  {
+    "key": "fe_desc_gm_prot_01",
+    "zh": "保护模式"
+  },
+  {
+    "key": "fe_desc_gm_prot_02",
+    "zh": "冲过终点后，可以按\"BUTTON\"打开游戏内菜单。打开菜单时，飞机会停止移动并消失，进入保护状态。关闭菜单后，要等到自由飞行结束、下一场赛事开始时才会重新出现。"
+  },
+  {
+    "key": "fe_howto_boost+score_01",
+    "zh": "想知道怎样得分？在这里查看详细说明。"
+  },
+  {
+    "key": "fe_howto_boost+score_02",
+    "zh": "屏幕右下角的喷射能量条显示你还能持续喷射多久。"
+  },
+  {
+    "key": "fe_howto_boost+score_03",
+    "zh": "完成特技、击落对手、抵挡攻击或消耗道具，都可以补充喷射能量。二级道具可转换出更多能量。"
+  },
+  {
+    "key": "fe_howto_boost+score_04",
+    "zh": "完成特技、击落对手、挡住攻击、超越对手或抢夺道具均可得分，其中击落对手的得分最高。"
+  },
+  {
+    "key": "fe_howto_pup_00",
+    "zh": "道具"
+  },
+  {
+    "key": "fe_howto_pup_lvls_01",
+    "zh": "一级"
+  },
+  {
+    "key": "fe_howto_pup_lvls_02",
+    "zh": "二级"
+  },
+  {
+    "key": "fe_howto_pup_cann_01",
+    "zh": "机炮"
+  },
+  {
+    "key": "fe_howto_pup_cann_02",
+    "zh": "火力强劲的机枪。瞄准标记变红时，向敌机倾泻弹雨。"
+  },
+  {
+    "key": "fe_howto_pup_cann_03",
+    "zh": "%LEVEL1_CANNON_BULLETNR% 发炮弹，造成普通伤害"
+  },
+  {
+    "key": "fe_howto_pup_cann_04",
+    "zh": "%LEVEL2_CANNON_BULLETNR% 发炮弹，造成大量伤害"
+  },
+  {
+    "key": "fe_howto_pup_miss_01",
+    "zh": "导弹"
+  },
+  {
+    "key": "fe_howto_pup_miss_02",
+    "zh": "锁定目标后发射导弹，让敌机尝尝爆炸的滋味。"
+  },
+  {
+    "key": "fe_howto_pup_miss_03",
+    "zh": "%LEVEL1_ROCKETNR% 枚导弹"
+  },
+  {
+    "key": "fe_howto_pup_miss_04",
+    "zh": "%LEVEL2_ROCKETNR% 枚导弹"
+  },
+  {
+    "key": "fe_howto_pup_mine_01",
+    "zh": "空雷"
+  },
+  {
+    "key": "fe_howto_pup_mine_02",
+    "zh": "被对手紧追不放？在身后布置空雷，给他们一点教训。"
+  },
+  {
+    "key": "fe_howto_pup_mine_03",
+    "zh": "1 枚空雷，适合狭窄区域"
+  },
+  {
+    "key": "fe_howto_pup_mine_04",
+    "zh": "3 枚旋转空雷，覆盖范围大"
+  },
+  {
+    "key": "fe_howto_pup_shoc_01",
+    "zh": "冲击波"
+  },
+  {
+    "key": "fe_howto_pup_shoc_02",
+    "zh": "靠近敌机后释放冲击波，可使其减速或将其击落。冲击波也能摧毁来袭导弹和空雷，用来保护自己。"
+  },
+  {
+    "key": "fe_howto_pup_shoc_03",
+    "zh": "爆炸半径 %LEVEL1_SHOCK_RAD% 米，造成普通伤害并减速"
+  },
+  {
+    "key": "fe_howto_pup_shoc_04",
+    "zh": "爆炸半径 %LEVEL2_SHOCK_RAD% 米，造成大量伤害并大幅减速"
+  },
+  {
+    "key": "fe_howto_pup_shield_01",
+    "zh": "护盾"
+  },
+  {
+    "key": "fe_howto_pup_shield_02",
+    "zh": "遭到对手围攻？开启护盾可短时间抵挡所有伤害。"
+  },
+  {
+    "key": "fe_howto_pup_shield_03",
+    "zh": "%LEVEL1_SHIELD_DURATION% 秒内免受伤害"
+  },
+  {
+    "key": "fe_howto_pup_shield_04",
+    "zh": "%LEVEL2_SHIELD_DURATION% 秒内免受伤害"
+  },
+  {
+    "key": "fe_howto_pup_rep_01",
+    "zh": "维修"
+  },
+  {
+    "key": "fe_howto_pup_rep_02",
+    "zh": "飞机冒烟了？立即维修，继续战斗。"
+  },
+  {
+    "key": "fe_howto_pup_rep_03",
+    "zh": "恢复到满耐久"
+  },
+  {
+    "key": "fe_howto_pup_rep_04",
+    "zh": "恢复耐久，并使其超过平常的上限"
+  },
+  {
+    "key": "cred_01",
+    "zh": "制作人"
+  },
+  {
+    "key": "cred_02",
+    "zh": "游戏程序"
+  },
+  {
+    "key": "cred_03",
+    "zh": "工具程序"
+  },
+  {
+    "key": "cred_04",
+    "zh": "引擎程序"
+  },
+  {
+    "key": "cred_05",
+    "zh": "游戏设计"
+  },
+  {
+    "key": "cred_06",
+    "zh": "主设计师"
+  },
+  {
+    "key": "cred_07",
+    "zh": "主程序员"
+  },
+  {
+    "key": "cred_08",
+    "zh": "主美术"
+  },
+  {
+    "key": "cred_09",
+    "zh": "美术"
+  },
+  {
+    "key": "cred_10",
+    "zh": "质量保证经理"
+  },
+  {
+    "key": "cred_11",
+    "zh": "质量保证团队"
+  },
+  {
+    "key": "cred_12",
+    "zh": "测试主管"
+  },
+  {
+    "key": "cred_13",
+    "zh": "测试人员"
+  },
+  {
+    "key": "cred_14",
+    "zh": "项目经理"
+  },
+  {
+    "key": "cred_15",
+    "zh": "工作室总监"
+  },
+  {
+    "key": "cred_16",
+    "zh": "行政支持"
+  },
+  {
+    "key": "cred_17",
+    "zh": "音乐与音效"
+  },
+  {
+    "key": "cred_18",
+    "zh": "设计顾问"
+  },
+  {
+    "key": "cred_19",
+    "zh": "市场推广"
+  },
+  {
+    "key": "cred_20",
+    "zh": "公共关系"
+  },
+  {
+    "key": "cred_21",
+    "zh": "特别鸣谢"
+  },
+  {
+    "key": "cred_22",
+    "zh": "Steam 质量保证团队"
+  },
+  {
+    "key": "cred_23",
+    "zh": "本地化"
+  },
+  {
+    "key": "plane_txt_01",
+    "zh": "飞机"
+  },
+  {
+    "key": "skin_txt_01",
+    "zh": "涂装"
+  },
+  {
+    "key": "plane_desc_pursuit",
+    "zh": "%PLANE01_NAME% 易于上手，操控和加速表现出色。机动性高于平均水平，但高速时较难操控，适合入门。"
+  },
+  {
+    "key": "plane_desc_cormoran",
+    "zh": "%PLANE02_NAME% 快速灵活，尤其适合难度较高的赛道。机身轻薄，不耐打，尽量避开交火。喷射时仍易于控制，是很好的入门机型。"
+  },
+  {
+    "key": "plane_desc_warrior",
+    "zh": "经典的多用途制空战斗机，速度快、机动性好，也能承受一定伤害。各项表现均衡，在狭窄区域尤其好用，推荐新手驾驶。"
+  },
+  {
+    "key": "plane_desc_speedster",
+    "zh": "%PLANE04_NAME% 加减速都快，适合有经验的飞行员。机动性一般，高速尤其是喷射时较难操控。它很快就能达到高于平均水平的极速。%PLANE04_NAME% 的抗打击能力较弱，入弯时可以刹车来缩小转弯半径。"
+  },
+  {
+    "key": "plane_desc_orca",
+    "zh": "这架飞机机动性出色，适合快速变向，极速和加速也高于平均水平。它能承受一定伤害，喷射时仍可操控，但操作灵敏，容易撞毁。适合多种赛道。"
+  },
+  {
+    "key": "plane_desc_condor",
+    "zh": "全金属机身让它比其他飞机更耐打。它一旦领先，就很难被击落。巡航速度快，但加速慢，机动性也一般。适合熟悉赛道和操作技巧的老手。"
+  },
+  {
+    "key": "plane_desc_stallion",
+    "zh": "全游戏最快的飞机，也是最脆弱的机型之一。加速出色，但驾驶难度高，减速也慢。直线上很容易超越对手，但也很容易成为靶子，老手也可能撞毁。适合开阔的长赛道，记得控制速度。"
+  },
+  {
+    "key": "plane_desc_drifter",
+    "zh": "专为特技飞行打造，加速出色，机动灵活。虽然耐久低、极速低于平均水平，但可以靠灵活变向甩开追兵，或减速让敌机冲到前方。它的喷射推力是游戏中最强的，适合有一定经验的玩家。"
+  },
+  {
+    "key": "fe_isl_desc_cany",
+    "zh": "河流切开峡谷，石柱林立，在沙漠中央形成一片石质绿洲。"
+  },
+  {
+    "key": "fe_isl_desc_hw",
+    "zh": "沙滩与熔岩河并存，展现大自然的美丽与力量。"
+  },
+  {
+    "key": "fe_isl_desc_al",
+    "zh": "冰川、绿野和宏大的建筑汇聚于此。这座岛屿是名副其实的北境明珠。"
+  },
+  {
+    "key": "fe_track_desc_cany_name",
+    "zh": "大坝"
+  },
+  {
+    "key": "fe_track_desc_cany",
+    "zh": "各种地形在这条赛道汇集。速度至关重要，但飞得越快，赛道上的障碍也越危险。"
+  },
+  {
+    "key": "fe_track_desc_hw01_name",
+    "zh": "潟湖"
+  },
+  {
+    "key": "fe_track_desc_hw01",
+    "zh": "这条开阔的赛道有几处棘手的隧道和弯道，关键是保持速度。"
+  },
+  {
+    "key": "fe_track_desc_hw02_name",
+    "zh": "热浪"
+  },
+  {
+    "key": "fe_track_desc_hw02",
+    "zh": "只有最勇敢的飞行员才敢挑战这条赛道：你将在距离熔岩河仅几米的上空飞过。"
+  },
+  {
+    "key": "fe_track_desc_hw03_name",
+    "zh": "沉船坟场"
+  },
+  {
+    "key": "fe_track_desc_hw03",
+    "zh": "古老遗迹、沉船坟场和险峻弯道构成了这条赛道。抓紧操纵杆，这里可不适合新手。"
+  },
+  {
+    "key": "fe_track_desc_al01_name",
+    "zh": "雪崩"
+  },
+  {
+    "key": "fe_track_desc_al01",
+    "zh": "从下坡回转到冰川和冰洞，这条赛道尽显北境严寒。坐稳了，速度可不慢。"
+  },
+  {
+    "key": "fe_track_desc_al02_name",
+    "zh": "炼油海岸"
+  },
+  {
+    "key": "fe_track_desc_al02",
+    "zh": "沿炼油厂海岸竞速，留意沿途的冰山和钻井平台。"
+  },
+  {
+    "key": "fe_ig_stage",
+    "zh": "阶段"
+  },
+  {
+    "key": "fe_ig_stage_01",
+    "zh": "第 1 阶段"
+  },
+  {
+    "key": "fe_ig_stage_02",
+    "zh": "第 2 阶段"
+  },
+  {
+    "key": "fe_ig_stage_03",
+    "zh": "第 3 阶段"
+  },
+  {
+    "key": "fe_ig_stage_04",
+    "zh": "第 4 阶段"
+  },
+  {
+    "key": "fe_ig_stage_05",
+    "zh": "第 5 阶段"
+  },
+  {
+    "key": "fe_ig_stage_06",
+    "zh": "第 6 阶段"
+  },
+  {
+    "key": "fe_ig_stage_07",
+    "zh": "第 7 阶段"
+  },
+  {
+    "key": "fe_arena_cany02_name",
+    "zh": "废料场"
+  },
+  {
+    "key": "fe_arena_hw01_name",
+    "zh": "巨石盆地"
+  },
+  {
+    "key": "fe_arena_hw01_desc",
+    "zh": "绕中央拱门飞行，利用岩石躲避和伏击敌人。迅速猛攻，一举击落对手！"
+  },
+  {
+    "key": "fe_arena_hw02_name",
+    "zh": "剑鱼礁"
+  },
+  {
+    "key": "fe_arena_hw02_desc",
+    "zh": "可在外围环带防守或设伏，也可以到开阔地交战，但要备足护盾。根据自己的打法选择战场！"
+  },
+  {
+    "key": "fe_arena_al02_name",
+    "zh": "兵工厂"
+  },
+  {
+    "key": "fe_arena_al02_desc",
+    "zh": "这座竞技场位于工厂区。穿梭于建筑之间时要保持警惕，敌机之外还有碰撞危险。稍不留神，就会撞上墙壁！"
+  },
+  {
+    "key": "fe_loadscr_00",
+    "zh": "提示："
+  },
+  {
+    "key": "achtxt_00",
+    "zh": "成就"
+  },
+  {
+    "key": "achievement_1_name",
+    "zh": "战斗就绪"
+  },
+  {
+    "key": "achievement_2_name",
+    "zh": "空中竞速冠军"
+  },
+  {
+    "key": "achievement_2_cond_pre",
+    "zh": "完成战役。"
+  },
+  {
+    "key": "achievement_2_cond_post",
+    "zh": "已完成战役。"
+  },
+  {
+    "key": "achievement_3_name",
+    "zh": "荣誉在身"
+  },
+  {
+    "key": "achievement_3_cond_pre",
+    "zh": "收集 %DECORATED_BADGENR% 枚徽章。"
+  },
+  {
+    "key": "achievement_3_cond_post",
+    "zh": "已收集 %DECORATED_BADGENR% 枚徽章。"
+  },
+  {
+    "key": "achievement_4_name",
+    "zh": "满载荣誉"
+  },
+  {
+    "key": "achievement_4_cond_pre",
+    "zh": "收集全部徽章。"
+  },
+  {
+    "key": "achievement_4_cond_post",
+    "zh": "已收集全部徽章。"
+  },
+  {
+    "key": "achievement_5_name",
+    "zh": "最后冲刺"
+  },
+  {
+    "key": "achievement_5_cond_pre",
+    "zh": "解锁战役中的所有赛事。"
+  },
+  {
+    "key": "achievement_5_cond_post",
+    "zh": "已解锁战役中的所有赛事。"
+  },
+  {
+    "key": "achievement_6_name",
+    "zh": "收藏家"
+  },
+  {
+    "key": "achievement_6_cond_pre",
+    "zh": "解锁全部飞机。"
+  },
+  {
+    "key": "achievement_6_cond_post",
+    "zh": "已解锁全部飞机。"
+  },
+  {
+    "key": "achievement_7_name",
+    "zh": "更衣室"
+  },
+  {
+    "key": "achievement_7_cond_pre",
+    "zh": "解锁全部涂装。"
+  },
+  {
+    "key": "achievement_7_cond_post",
+    "zh": "已解锁全部涂装。"
+  },
+  {
+    "key": "achievement_8_name",
+    "zh": "首场胜利"
+  },
+  {
+    "key": "achievement_8_cond_pre",
+    "zh": "赢得首场在线比赛！"
+  },
+  {
+    "key": "achievement_8_cond_post",
+    "zh": "已赢得一场多人比赛。"
+  },
+  {
+    "key": "achievement_9_name",
+    "zh": "试飞员"
+  },
+  {
+    "key": "achievement_9_cond_pre",
+    "zh": "驾驶每架飞机赢得一场比赛。"
+  },
+  {
+    "key": "achievement_9_cond_post",
+    "zh": "已驾驶每架飞机赢得比赛。"
+  },
+  {
+    "key": "achievement_10_name",
+    "zh": "飞行成瘾"
+  },
+  {
+    "key": "achievement_10_cond_pre",
+    "zh": "连续 %ADDICTED_DAYSNR% 天每天至少完成一场比赛。"
+  },
+  {
+    "key": "achievement_10_cond_post",
+    "zh": "已连续 %ADDICTED_DAYSNR% 天每天至少完成一场比赛。"
+  },
+  {
+    "key": "achievement_11_name",
+    "zh": "震慑全场"
+  },
+  {
+    "key": "achievement_11_cond_pre",
+    "zh": "用冲击波同时击落两名玩家。"
+  },
+  {
+    "key": "achievement_11_cond_post",
+    "zh": "已用冲击波同时击落两名玩家。"
+  },
+  {
+    "key": "achievement_12_name",
+    "zh": "道具达人"
+  },
+  {
+    "key": "achievement_12_cond_pre",
+    "zh": "每种道具至少使用一次。"
+  },
+  {
+    "key": "achievement_12_cond_post",
+    "zh": "已使用过所有种类的道具。"
+  },
+  {
+    "key": "badgetxt_00",
+    "zh": "徽章"
+  },
+  {
+    "key": "badgetxt_01",
+    "zh": "徽章"
+  },
+  {
+    "key": "badge_01_name",
+    "zh": "导弹尖兵"
+  },
+  {
+    "key": "badge_01_cond",
+    "zh": "用导弹累计击落 %ROCKETRANGER_NEXTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_02_name",
+    "zh": "特技飞行员"
+  },
+  {
+    "key": "badge_02_cond",
+    "zh": "在游戏中累计完成 %STUNTMAN_NEXTBADGENR% 次特技。"
+  },
+  {
+    "key": "badge_03_name",
+    "zh": "空战王牌"
+  },
+  {
+    "key": "badge_03_cond",
+    "zh": "用机炮累计击落 %FIGHTERACE_NEXTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_04_name",
+    "zh": "冲击专家"
+  },
+  {
+    "key": "badge_04_cond",
+    "zh": "用冲击波累计击落 %SHOCKER_NEXTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_05_name",
+    "zh": "机修师"
+  },
+  {
+    "key": "badge_05_cond",
+    "zh": "使用维修 %MECHANIC_NEXTBADGENR% 次。"
+  },
+  {
+    "key": "badge_06_name",
+    "zh": "布雷专家"
+  },
+  {
+    "key": "badge_06_cond",
+    "zh": "用空雷累计击落 %DEDICATEDMINER_NEXTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_07_name",
+    "zh": "固若金汤"
+  },
+  {
+    "key": "badge_07_cond",
+    "zh": "用护盾累计抵挡 %UNPENETRABLE_NEXTBADGENR% 点伤害。"
+  },
+  {
+    "key": "badge_08_name",
+    "zh": "常旅客"
+  },
+  {
+    "key": "badge_08_cond",
+    "zh": "累计飞行 %FREQFLYER_NEXTBADGENR% 小时。"
+  },
+  {
+    "key": "badge_09_name",
+    "zh": "废物利用"
+  },
+  {
+    "key": "badge_09_cond",
+    "zh": "将 %WASTEMAN_NEXTBADGENR% 个道具转换为喷射能量。"
+  },
+  {
+    "key": "badge_10_name",
+    "zh": "掠地飞行"
+  },
+  {
+    "key": "badge_10_cond",
+    "zh": "累计贴地飞行 %HOVER_NEXTBADGENR% 米。"
+  },
+  {
+    "key": "badge_11_name",
+    "zh": "硬铝机身"
+  },
+  {
+    "key": "badge_11_cond",
+    "zh": "用同一架飞机承受 %DURAL_NEXTBADGENR% 点伤害而不坠毁。"
+  },
+  {
+    "key": "badge_12_name",
+    "zh": "加力燃烧室"
+  },
+  {
+    "key": "badge_12_cond",
+    "zh": "持续喷射 %AFTERBURNER_NEXTBADGENR% 秒。"
+  },
+  {
+    "key": "badge_13_name",
+    "zh": "连环击落"
+  },
+  {
+    "key": "badge_13_cond",
+    "zh": "在未被击落的情况下连续击落三名对手，累计达成 %SERIALKILLER_NEXTBADGENR% 次。"
+  },
+  {
+    "key": "badge_14_name",
+    "zh": "喷射达人"
+  },
+  {
+    "key": "badge_14_cond",
+    "zh": "累计喷射 %BOOSTERPACK_NEXTBADGENR% 分钟。"
+  },
+  {
+    "key": "badge_15_name",
+    "zh": "胜者万岁"
+  },
+  {
+    "key": "badge_15_cond",
+    "zh": "赢得 %HAILVICTOR_NEXTBADGENR% 场在线比赛。"
+  },
+  {
+    "key": "medaltxt_00",
+    "zh": "奖牌"
+  },
+  {
+    "key": "medaltxt_01",
+    "zh": "奖牌"
+  },
+  {
+    "key": "medal_01_name",
+    "zh": "同级第一"
+  },
+  {
+    "key": "medal_01_cond",
+    "zh": "赢得一场道具竞速。"
+  },
+  {
+    "key": "medal_02_name",
+    "zh": "极速飞手"
+  },
+  {
+    "key": "medal_02_cond",
+    "zh": "赢得一场极速竞速。"
+  },
+  {
+    "key": "medal_03_name",
+    "zh": "扫雷手"
+  },
+  {
+    "key": "medal_03_cond",
+    "zh": "用冲击波摧毁一枚空雷。"
+  },
+  {
+    "key": "medal_04_name",
+    "zh": "反制措施"
+  },
+  {
+    "key": "medal_04_cond",
+    "zh": "用冲击波摧毁一枚导弹。"
+  },
+  {
+    "key": "medal_05_name",
+    "zh": "猝不及防"
+  },
+  {
+    "key": "medal_05_cond",
+    "zh": "布设空雷后 %INSTANTSUPRISE_SECONDS% 秒内用该空雷击落一名玩家。"
+  },
+  {
+    "key": "medal_06_name",
+    "zh": "音爆高手"
+  },
+  {
+    "key": "medal_06_cond",
+    "zh": "至少产生 %BOOMER_BOOMNR% 次音爆。"
+  },
+  {
+    "key": "medal_07_name",
+    "zh": "艺术家"
+  },
+  {
+    "key": "medal_07_cond",
+    "zh": "更换飞机涂装。"
+  },
+  {
+    "key": "medal_08_name",
+    "zh": "环游世界"
+  },
+  {
+    "key": "medal_08_cond",
+    "zh": "在每条赛道上都赢得一场比赛。"
+  },
+  {
+    "key": "medal_09_name",
+    "zh": "护盾全开"
+  },
+  {
+    "key": "medal_10_name",
+    "zh": "后来居上"
+  },
+  {
+    "key": "medal_10_cond",
+    "zh": "在首圈结束时位列末位的情况下赢得比赛。"
+  },
+  {
+    "key": "medal_11_name",
+    "zh": "从头领先到最后"
+  },
+  {
+    "key": "medal_12_name",
+    "zh": "和平使者"
+  },
+  {
+    "key": "medal_12_cond",
+    "zh": "在不使用道具的情况下赢得一场比赛。"
+  },
+  {
+    "key": "medal_13_name",
+    "zh": "碰撞测试员"
+  },
+  {
+    "key": "medal_13_cond",
+    "zh": "在单场比赛中撞毁 %CRASHTEST_CRASHNR% 次。"
+  },
+  {
+    "key": "medal_14_name",
+    "zh": "永不放弃"
+  },
+  {
+    "key": "medal_14_cond",
+    "zh": "在最后 %HOPEDIES_SECONDSLEFT% 秒超越第一名，并赢得一场生存淘汰赛。"
+  },
+  {
+    "key": "medal_15_name",
+    "zh": "痛快复仇"
+  },
+  {
+    "key": "medal_15_cond",
+    "zh": "被击落后 %SWEETREVENGE_SECONDS% 秒内击落对方。"
+  },
+  {
+    "key": "medal_16_name",
+    "zh": "灵巧闪避"
+  },
+  {
+    "key": "medal_16_cond",
+    "zh": "不使用道具，躲开一枚射向你的导弹。"
+  },
+  {
+    "key": "medal_17_name",
+    "zh": "一个不留"
+  },
+  {
+    "key": "medal_17_cond",
+    "zh": "在一场八人在线赛事中，将每名对手至少击落一次。"
+  },
+  {
+    "key": "medal_18_name",
+    "zh": "神枪手"
+  },
+  {
+    "key": "medal_18_cond",
+    "zh": "只使用一个普通或强化机炮道具，击落 %GUNSLINGER_KILLSNR% 名玩家。"
+  },
+  {
+    "key": "medal_19_name",
+    "zh": "超速罚单"
+  },
+  {
+    "key": "medal_20_name",
+    "zh": "破坏者"
+  },
+  {
+    "key": "medal_21_name",
+    "zh": "超越狂潮"
+  },
+  {
+    "key": "medal_21_cond",
+    "zh": "完成一场至少超越对手 %OVERTAKEFRENZY_OVERTAKESNR% 次的比赛。"
+  },
+  {
+    "key": "medal_22_name",
+    "zh": "环形世界"
+  },
+  {
+    "key": "medal_23_name",
+    "zh": "锋利刀刃"
+  },
+  {
+    "key": "medal_24_name",
+    "zh": "来追我呀"
+  },
+  {
+    "key": "medal_25_name",
+    "zh": "道具收集者"
+  },
+  {
+    "key": "medal_25_cond",
+    "zh": "在一场在线赛事中拾取最多道具。"
+  },
+  {
+    "key": "medal_26_name",
+    "zh": "特技猎手"
+  },
+  {
+    "key": "medal_26_cond",
+    "zh": "在一场在线赛事中完成最多特技。"
+  },
+  {
+    "key": "medal_27_name",
+    "zh": "团队合作"
+  },
+  {
+    "key": "medal_27_cond",
+    "zh": "在团队死斗中，用一次护盾或维修同时支援 %TEAMWORK_SIMULT_ASSISTEDPLAYERSNR% 名玩家。"
+  },
+  {
+    "key": "medal_28_name",
+    "zh": "角斗士"
+  },
+  {
+    "key": "medal_28_cond",
+    "zh": "赢得 %GLADIATIOR_MATCHWINSNR% 场多人竞技场比赛。"
+  },
+  {
+    "key": "medal_29_name",
+    "zh": "称霸全场"
+  },
+  {
+    "key": "medal_29_cond",
+    "zh": "在一场竞技场比赛中获得第一，且击落数超过 %KOTH_KILLNR%。"
+  },
+  {
+    "key": "unl_plane_01",
+    "zh": "需要完成 %PLANEUNL_REQ_LIST% 才能解锁这架飞机。"
+  },
+  {
+    "key": "unl_skin_01",
+    "zh": "需要完成 %SKINUNL_REQ_LIST% 才能解锁此涂装。"
+  },
+  {
+    "key": "unl_new_skin_01",
+    "zh": "已解锁新涂装"
+  },
+  {
+    "key": "unl_new_title_01",
+    "zh": "已解锁新称号"
+  },
+  {
+    "key": "unl_new_medal_01",
+    "zh": "已解锁新奖牌"
+  },
+  {
+    "key": "unl_new_badge_01",
+    "zh": "已解锁新徽章"
+  },
+  {
+    "key": "unl_new_stage_01",
+    "zh": "已解锁新阶段"
+  },
+  {
+    "key": "unl_new_pup_01",
+    "zh": "已解锁新道具"
+  },
+  {
+    "key": "tuttxt_01",
+    "zh": "教程"
+  },
+  {
+    "key": "tut_skip_01",
+    "zh": "跳过教程"
+  },
+  {
+    "key": "tut_skip_02",
+    "zh": "确定要跳过教程吗？建议先完成教程。"
+  },
+  {
+    "key": "tut_mess_01",
+    "zh": "欢迎参加 SkyDrift 飞行教程！"
+  },
+  {
+    "key": "tut_mess_03",
+    "zh": "第二课将介绍各类道具。"
+  },
+  {
+    "key": "tut_mess_04",
+    "zh": "第三课将介绍加速环。"
+  },
+  {
+    "key": "tut_mess_08",
+    "zh": "你还可以侧身飞行，以便快速转向或穿过狭窄区域。"
+  },
+  {
+    "key": "tut_mess_09",
+    "zh": "按屏幕提示侧身飞行。%RIGHT_STICK%"
+  },
+  {
+    "key": "tut_mess_10",
+    "zh": "使用 %RIGHT_STICK%"
+  },
+  {
+    "key": "tut_mess_11",
+    "zh": "每架飞机都可以短时间喷射加速。"
+  },
+  {
+    "key": "tut_mess_13",
+    "zh": "完成特技、击落敌机、抵挡攻击和转换道具，都可以获得喷射能量。"
+  },
+  {
+    "key": "tut_mess_14",
+    "zh": "二级道具可以转换出更多喷射能量。"
+  },
+  {
+    "key": "tut_mess_16",
+    "zh": "按下喷射加速键！"
+  },
+  {
+    "key": "tut_mess_19",
+    "zh": "很好，进入下一课！"
+  },
+  {
+    "key": "tut_mess_20",
+    "zh": "很好！"
+  },
+  {
+    "key": "tut_mess_21",
+    "zh": "干得漂亮！"
+  },
+  {
+    "key": "tut_mess_22",
+    "zh": "恭喜，你一定会成为出色的飞行员！"
+  },
+  {
+    "key": "tut_mess_23",
+    "zh": "恭喜！"
+  },
+  {
+    "key": "tut_mess_24",
+    "zh": "好！"
+  },
+  {
+    "key": "tut_mess_25",
+    "zh": "不错！"
+  },
+  {
+    "key": "tut_mess_26",
+    "zh": "太出色了！"
+  },
+  {
+    "key": "tut_mess_27",
+    "zh": "真酷！"
+  },
+  {
+    "key": "tut_mess_28",
+    "zh": "太棒了！"
+  },
+  {
+    "key": "tut_mess_29",
+    "zh": "完美！"
+  },
+  {
+    "key": "tut_mess_30",
+    "zh": "精彩！"
+  },
+  {
+    "key": "tut_mess_31",
+    "zh": "干得漂亮，已经完成一半了！"
+  },
+  {
+    "key": "tut_mess_33",
+    "zh": "飞完这一圈后继续！"
+  },
+  {
+    "key": "tut_mess_35",
+    "zh": "SkyDrift 中有多种道具。"
+  },
+  {
+    "key": "tut_mess_37",
+    "zh": "拾取一个道具。"
+  },
+  {
+    "key": "tut_mess_39",
+    "zh": "按下使用道具键！"
+  },
+  {
+    "key": "tut_mess_42",
+    "zh": "按下切换道具键！"
+  },
+  {
+    "key": "tut_mess_44",
+    "zh": "按下转换道具键！"
+  },
+  {
+    "key": "tut_mess_46",
+    "zh": "二级道具威力更大，转换后也能获得更多喷射能量。"
+  },
+  {
+    "key": "tut_mess_47",
+    "zh": "选中导弹道具后，按 %BUTTON_X% 即可发射导弹。"
+  },
+  {
+    "key": "tut_mess_48",
+    "zh": "发射前要先锁定才能命中目标。现在按住 %BUTTON_X% 片刻，一次发射所有导弹。"
+  },
+  {
+    "key": "tut_mess_50",
+    "zh": "护盾可以抵挡敌方道具，现在试着使用它！"
+  },
+  {
+    "key": "tut_mess_54",
+    "zh": "你已经学会使用道具了。现在用道具击落三架敌机！"
+  },
+  {
+    "key": "tut_mess_55",
+    "zh": "完成这场比赛以继续教程。"
+  },
+  {
+    "key": "tut_mess_arena_01",
+    "zh": "此模式的目标是获得最高分。击落敌机、躲避伤害、抵挡攻击和修复飞机都能得分。"
+  },
+  {
+    "key": "tut_mess_arena_02",
+    "zh": "击落敌机可为团队得分。任一队达到击落数上限或时间用尽时，比赛结束。"
+  },
+  {
+    "key": "tut_mess_arena_03",
+    "zh": "在团队死斗中，所有飞机都更耐打，单独击落敌机更加困难。"
+  },
+  {
+    "key": "tut_mess_arena_04",
+    "zh": "在团队死斗中，维修和护盾也会惠及附近队友。"
+  },
+  {
+    "key": "countdown_10",
+    "zh": "十"
+  },
+  {
+    "key": "countdown_09",
+    "zh": "九"
+  },
+  {
+    "key": "countdown_08",
+    "zh": "八"
+  },
+  {
+    "key": "countdown_07",
+    "zh": "七"
+  },
+  {
+    "key": "countdown_06",
+    "zh": "六"
+  },
+  {
+    "key": "countdown_05",
+    "zh": "五"
+  },
+  {
+    "key": "countdown_04",
+    "zh": "四"
+  },
+  {
+    "key": "countdown_03",
+    "zh": "三"
+  },
+  {
+    "key": "countdown_02",
+    "zh": "二"
+  },
+  {
+    "key": "countdown_01",
+    "zh": "一"
+  },
+  {
+    "key": "countdown_00",
+    "zh": "零"
+  },
+  {
+    "key": "ig_kill_double_01",
+    "zh": "双杀"
+  },
+  {
+    "key": "ig_kill_triple_01",
+    "zh": "三杀"
+  },
+  {
+    "key": "ig_kill_spree_01",
+    "zh": "连续击落"
+  },
+  {
+    "key": "ig_kill_monster_01",
+    "zh": "毁灭者"
+  },
+  {
+    "key": "ig_defense_01",
+    "zh": "毫发无伤"
+  },
+  {
+    "key": "ig_mess_lead_01",
+    "zh": "你已取得领先！"
+  },
+  {
+    "key": "ig_mess_1min_01",
+    "zh": "还剩一分钟！"
+  },
+  {
+    "key": "ig_mess_30sec_01",
+    "zh": "还剩三十秒！"
+  },
+  {
+    "key": "ig_mess_match_end_01",
+    "zh": "比赛结束"
+  },
+  {
+    "key": "ig_mess_match_start_01",
+    "zh": "比赛即将开始"
+  },
+  {
+    "key": "ig_defense_shield_01",
+    "zh": "无敌"
+  },
+  {
+    "key": "ig_defense_rep_01",
+    "zh": "再生"
+  },
+  {
+    "key": "ig_defense_repem_01",
+    "zh": "起死回生"
+  },
+  {
+    "key": "ig_defended_01",
+    "zh": "已挡下"
+  },
+  {
+    "key": "ig_defended_02",
+    "zh": "护盾挡下"
+  },
+  {
+    "key": "ig_mess_win_01",
+    "zh": "你赢了"
+  },
+  {
+    "key": "ig_mess_win_02",
+    "zh": "你获胜了"
+  },
+  {
+    "key": "ig_mess_onred_01",
+    "zh": "你在红队"
+  },
+  {
+    "key": "ig_mess_onblu_01",
+    "zh": "你在蓝队"
+  },
+  {
+    "key": "ig_kill_assist_01",
+    "zh": "僚机支援"
+  },
+  {
+    "key": "ig_assister_repair_01",
+    "zh": "机修师"
+  },
+  {
+    "key": "ig_assisted_repair_01",
+    "zh": "已修复"
+  },
+  {
+    "key": "ig_assister_shield_01",
+    "zh": "守护者"
+  },
+  {
+    "key": "ig_assisted_shield_01",
+    "zh": "受到保护"
+  },
+  {
+    "key": "ig_mess_tdm_tip_01",
+    "zh": "团队协作至关重要，集火击落敌机！"
+  },
+  {
+    "key": "ig_mess_redwon_01",
+    "zh": "红队获胜！"
+  },
+  {
+    "key": "ig_mess_bluwon_01",
+    "zh": "蓝队获胜！"
+  },
+  {
+    "key": "ig_mess_tdm_helpkill_01",
+    "zh": "对方已经受损，协助击落！"
+  },
+  {
+    "key": "ig_mess_tdm_helpkill_02",
+    "zh": "所有人集火该目标！"
+  },
+  {
+    "key": "ig_mess_tdm_help_01",
+    "zh": "情况危急，需要支援！"
+  },
+  {
+    "key": "ig_mess_racestart_01",
+    "zh": "比赛即将开始！"
+  },
+  {
+    "key": "ig_mess_lastlap_01",
+    "zh": "最后一圈！"
+  },
+  {
+    "key": "ig_mess_grat_01",
+    "zh": "干得漂亮，你赢了！"
+  },
+  {
+    "key": "ig_mess_sr_tip_02",
+    "zh": "尽可能多穿过加速环！"
+  },
+  {
+    "key": "ig_mess_su_warn_01",
+    "zh": "快超越一名对手，否则你会被淘汰！"
+  },
+  {
+    "key": "ig_mess_su_lastround_01",
+    "zh": "最后一轮淘汰。"
+  },
+  {
+    "key": "ig_mess_su_elim_01",
+    "zh": "即将开始淘汰。"
+  },
+  {
+    "key": "ig_mess_su_close_01",
+    "zh": "好险"
+  },
+  {
+    "key": "ig_mess_su_eliminated_01",
+    "zh": "你已被淘汰。"
+  },
+  {
+    "key": "fe_stats_highestspeed",
+    "zh": "最高速度"
+  },
+  {
+    "key": "fe_stats_avgspeed",
+    "zh": "平均速度"
+  },
+  {
+    "key": "fe_stats_timeasfirst",
+    "zh": "领跑时间"
+  },
+  {
+    "key": "fe_stats_milesflown",
+    "zh": "累计飞行里程"
+  },
+  {
+    "key": "fe_stats_totalplaytime",
+    "zh": "总游玩时间"
+  },
+  {
+    "key": "fe_stats_longestflight",
+    "zh": "最长无伤飞行"
+  },
+  {
+    "key": "fe_stats_totalevents",
+    "zh": "参赛总场次"
+  },
+  {
+    "key": "fe_stats_singleeventswon",
+    "zh": "获胜总场次"
+  },
+  {
+    "key": "fe_stats_eventswonperc",
+    "zh": "比赛胜率"
+  },
+  {
+    "key": "fe_stats_planesowned",
+    "zh": "已拥有飞机"
+  },
+  {
+    "key": "fe_stats_skinsacquired",
+    "zh": "已获得涂装"
+  },
+  {
+    "key": "fe_stats_planeusage",
+    "zh": "各机型使用时间"
+  },
+  {
+    "key": "fe_stats_favoritepowerup",
+    "zh": "最常用道具"
+  },
+  {
+    "key": "fe_stats_powerupsused",
+    "zh": "已使用道具"
+  },
+  {
+    "key": "fe_stats_powerupsevaded",
+    "zh": "躲过的道具"
+  },
+  {
+    "key": "fe_stats_powerupsconverted",
+    "zh": "已转换道具"
+  },
+  {
+    "key": "fe_stats_accuracy",
+    "zh": "喷射时长（秒）"
+  },
+  {
+    "key": "fe_stats_boostused",
+    "zh": "穿过的加速环"
+  },
+  {
+    "key": "fe_stats_ringspassed",
+    "zh": "音爆次数"
+  },
+  {
+    "key": "fe_stats_sonicbooms",
+    "zh": "贴近飞行总距离"
+  },
+  {
+    "key": "fe_stats_totalhug",
+    "zh": "淘汰倒计时超越次数"
+  },
+  {
+    "key": "fe_stats_countdownovertakes",
+    "zh": "最长连杀"
+  },
+  {
+    "key": "fe_stats_longestkillstreak",
+    "zh": "击落 / 被击落比"
+  },
+  {
+    "key": "fe_stats_killtodeath",
+    "zh": "伤害总量"
+  },
+  {
+    "key": "fe_stats_totaldamage",
+    "zh": "助攻"
+  },
+  {
+    "key": "fe_stats_killassists",
+    "zh": "防御支援"
+  },
+  {
+    "key": "fe_stats_defensivesupport",
+    "zh": "特技总次数"
+  },
+  {
+    "key": "fe_stats_totalstunts",
+    "zh": "赛事奖励"
+  },
+  {
+    "key": "fe_stats_eventbonus",
+    "zh": "徽章奖励"
+  },
+  {
+    "key": "fe_stats_badgebonus",
+    "zh": "总经验值与等级"
+  },
+  {
+    "key": "fe_stats_totalxp",
+    "zh": "撞毁次数"
+  },
+  {
+    "key": "fe_stats_crashes",
+    "zh": "单场最多撞毁次数"
+  },
+  {
+    "key": "fe_stats_mostcrashes",
+    "zh": "场均撞毁次数"
+  },
+  {
+    "key": "fe_stats_averagecrashes",
+    "zh": "最常攻击的目标"
+  },
+  {
+    "key": "fe_stats_favoritetarget",
+    "zh": "宿敌"
+  },
+  {
+    "key": "fe_stats_nemesis",
+    "zh": "击落的飞机"
+  },
+  {
+    "key": "fe_stats_planesshot",
+    "zh": "击落的好友"
+  },
+  {
+    "key": "fe_stats_friendsshot",
+    "zh": "击落的好友"
+  },
+  {
+    "key": "fe_trial_unavailable",
+    "zh": "试玩版中无法使用此内容。"
+  },
+  {
+    "key": "fe_trial_needfull_track_01",
+    "zh": "解锁完整版后才能游玩这条赛道"
+  },
+  {
+    "key": "fe_trial_needfull_plane_01",
+    "zh": "解锁完整版后才能驾驶这架飞机"
+  },
+  {
+    "key": "fe_trial_needfull_01",
+    "zh": "购买完整版后才能使用此内容。"
+  },
+  {
+    "key": "fe_trial_buyfull_01",
+    "zh": "购买完整版"
+  },
+  {
+    "key": "titles_01",
+    "zh": "新手"
+  },
+  {
+    "key": "titles_02",
+    "zh": "蚱蜢"
+  },
+  {
+    "key": "titles_03",
+    "zh": "闪避者"
+  },
+  {
+    "key": "titles_04",
+    "zh": "炮手"
+  },
+  {
+    "key": "titles_05",
+    "zh": "冲锋者"
+  },
+  {
+    "key": "titles_06",
+    "zh": "飞毛腿"
+  },
+  {
+    "key": "titles_07",
+    "zh": "剃刀"
+  },
+  {
+    "key": "titles_08",
+    "zh": "彗星"
+  },
+  {
+    "key": "titles_09",
+    "zh": "天空骑士"
+  },
+  {
+    "key": "titles_10",
+    "zh": "大鸟"
+  },
+  {
+    "key": "titles_11",
+    "zh": "火箭手"
+  },
+  {
+    "key": "titles_12",
+    "zh": "粉碎者"
+  },
+  {
+    "key": "titles_13",
+    "zh": "天空漂移者"
+  },
+  {
+    "key": "titles_14",
+    "zh": "球状闪电"
+  },
+  {
+    "key": "titles_15",
+    "zh": "男爵"
+  },
+  {
+    "key": "titles_16",
+    "zh": "王牌"
+  },
+  {
+    "key": "titles_17",
+    "zh": "天空领主"
+  },
+  {
+    "key": "titles_18",
+    "zh": "燃空者"
+  },
+  {
+    "key": "titles_19",
+    "zh": "猛禽"
+  },
+  {
+    "key": "titles_20",
+    "zh": "伊卡洛斯"
+  },
+  {
+    "key": "titles_21",
+    "zh": "天使之翼"
+  },
+  {
+    "key": "titles_22",
+    "zh": "大天使"
+  },
+  {
+    "key": "titles_23",
+    "zh": "黑杰克"
+  },
+  {
+    "key": "titles_24",
+    "zh": "极速飞球"
+  },
+  {
+    "key": "titles_25",
+    "zh": "野马"
+  },
+  {
+    "key": "titles_26",
+    "zh": "火炬"
+  },
+  {
+    "key": "titles_27",
+    "zh": "逐浪者"
+  },
+  {
+    "key": "titles_28",
+    "zh": "神射手"
+  },
+  {
+    "key": "titles_29",
+    "zh": "和平缔造者"
+  },
+  {
+    "key": "titles_30",
+    "zh": "冲击专家"
+  },
+  {
+    "key": "titles_31",
+    "zh": "爆破手"
+  },
+  {
+    "key": "titles_32",
+    "zh": "狂人"
+  },
+  {
+    "key": "titles_33",
+    "zh": "铁锤"
+  },
+  {
+    "key": "ig_mess_tdm_repairmate_01",
+    "zh": "靠近 %TEAMMATE_PLAYERNAME%，用维修或护盾帮助队友！"
+  },
+  {
+    "key": "ig_mess_tdm_helpkill_03",
+    "zh": "%WEAKOPPONENT_PLAYERNAME% 已严重受损，快去击落对方！"
+  },
+  {
+    "key": "rich_pres_01",
+    "zh": "%FRIENDNAME% %FRIEND_STATUS% 正在玩 SkyDrift。%FRIEND_STATUS_CAMPMULT% %FRIEND_STATUS_GAMEMODE%，%FRIENDSTATUS_STAGENR% - %FRIENDSTATUS_TRACKNAME%"
+  },
+  {
+    "key": "err_mess_prof_01",
+    "zh": "你的个人资料已无法访问。"
+  },
+  {
+    "key": "err_mess_connlost_01",
+    "zh": "网络连接已断开。重新联网后才能使用多人模式和排行榜。"
+  },
+  {
+    "key": "err_mess_nodlc_avail_01",
+    "zh": "目前没有可下载的内容，请稍后再试。"
+  },
+  {
+    "key": "fe_mess_newdlc_avail_01",
+    "zh": "有新内容可用。按 %BUTTON_A% 打开 Steam 商店。"
+  },
+  {
+    "key": "err_mess_storage_removed",
+    "zh": "存储设备已移除，将无法保存游戏进度。"
+  },
+  {
+    "key": "err_mess_dlc_corr_01",
+    "zh": "已下载的内容无法使用。"
+  },
+  {
+    "key": "err_mess_update_01",
+    "zh": "你尝试加入的游戏版本不同，需要通过 Xbox LIVE 更新。"
+  },
+  {
+    "key": "err_mess_update_02",
+    "zh": "此内容需要通过 Xbox LIVE 更新后才能使用。"
+  },
+  {
+    "key": "err_mess_gameinprog_01",
+    "zh": "比赛正在进行，无法连接。"
+  },
+  {
+    "key": "err_mess_signout_01",
+    "zh": "已登出"
+  },
+  {
+    "key": "err_mess_sign-in_change_01",
+    "zh": "登录状态已更改。"
+  },
+  {
+    "key": "err_mess_leader_post_01",
+    "zh": "网络连接已断开，无法上传排行榜成绩。"
+  },
+  {
+    "key": "err_mess_prof_char_01",
+    "zh": "个人资料中的不受支持字符将替换为 %ERROR_REPLACEMENT_CHARACTER%。"
+  },
+  {
+    "key": "fe_track_sett_diff_easy",
+    "zh": "简单"
+  },
+  {
+    "key": "fe_track_sett_diff_medium",
+    "zh": "普通"
+  },
+  {
+    "key": "fe_track_sett_diff_hard",
+    "zh": "困难"
+  },
+  {
+    "key": "fe_track_sett_reverse_01",
+    "zh": "反向"
+  },
+  {
+    "key": "fe_track_sett_weather_00",
+    "zh": "时段与天气"
+  },
+  {
+    "key": "fe_track_sett_weather_sunny",
+    "zh": "晴朗"
+  },
+  {
+    "key": "fe_track_sett_weather_afternoon",
+    "zh": "午后"
+  },
+  {
+    "key": "fe_track_sett_weather_cloudy",
+    "zh": "多云"
+  },
+  {
+    "key": "fe_track_sett_weather_sunset",
+    "zh": "日落"
+  },
+  {
+    "key": "fe_track_sett_weather_stormy",
+    "zh": "暴风雨"
+  },
+  {
+    "key": "fe_track_sett_weather_clearsky",
+    "zh": "晴空"
+  },
+  {
+    "key": "fe_track_sett_weather_dawn",
+    "zh": "黎明"
+  },
+  {
+    "key": "fe_track_sett_weather_stormysunset",
+    "zh": "风暴日落"
+  },
+  {
+    "key": "fe_track_sett_weather_clearsunset",
+    "zh": "晴空日落"
+  },
+  {
+    "key": "fe_track_sett_weather_cloudysunset",
+    "zh": "多云日落"
+  },
+  {
+    "key": "fe_track_sett_weather_sunnyafternoon",
+    "zh": "晴朗午后"
+  },
+  {
+    "key": "fe_track_sett_weather_cloudyafternoon",
+    "zh": "多云午后"
+  },
+  {
+    "key": "fe_track_sett_weather_clearafternoon",
+    "zh": "晴空午后"
+  },
+  {
+    "key": "fe_track_sett_weather_cleardawn",
+    "zh": "晴空黎明"
+  },
+  {
+    "key": "fe_track_sett_weather_cloudydawn",
+    "zh": "多云黎明"
+  },
+  {
+    "key": "fe_track_sett_weather_stormydawn",
+    "zh": "风暴黎明"
+  },
+  {
+    "key": "fe_track_sett_weather_infernal",
+    "zh": "炽热"
+  },
+  {
+    "key": "fe_track_sett_weather_inferno",
+    "zh": "炼狱"
+  },
+  {
+    "key": "fe_track_sett_weather_tropicalsun",
+    "zh": "热带晴天"
+  },
+  {
+    "key": "fe_track_sett_weather_rainy",
+    "zh": "雨天"
+  },
+  {
+    "key": "tut_mess_58",
+    "zh": "道具图标在屏幕上闪烁时，就该使用这个道具了。"
+  },
+  {
+    "key": "tut_mess_61",
+    "zh": "采用侧身飞行姿态可以更快转向。"
+  },
+  {
+    "key": "tut_mess_60",
+    "zh": "恭喜！你已完成教程。"
+  },
+  {
+    "key": "ig_hud_stunt_hug_01",
+    "zh": "贴近飞行"
+  },
+  {
+    "key": "ig_hud_stunt_draft_01",
+    "zh": "尾流跟飞"
+  },
+  {
+    "key": "ig_hud_stunt_crossing_01",
+    "zh": "交错飞行"
+  },
+  {
+    "key": "ig_hud_stunt_overtake_01",
+    "zh": "超越"
+  },
+  {
+    "key": "ig_hud_stunt_highfive_01",
+    "zh": "擦肩而过"
+  },
+  {
+    "key": "ig_hud_stunt_chasetodeath_01",
+    "zh": "追击至击落"
+  },
+  {
+    "key": "ig_hud_stunt_kill_cannon_01",
+    "zh": "机炮击落"
+  },
+  {
+    "key": "ig_hud_stunt_kill_missile_01",
+    "zh": "导弹击落"
+  },
+  {
+    "key": "ig_hud_stunt_kill_shock_01",
+    "zh": "冲击波击落"
+  },
+  {
+    "key": "ig_hud_stunt_kill_mine_01",
+    "zh": "空雷击落"
+  },
+  {
+    "key": "ig_hud_stunt_damage_01",
+    "zh": "伤害"
+  },
+  {
+    "key": "ig_hud_stunt_counter_01",
+    "zh": "反制"
+  },
+  {
+    "key": "ig_hud_stunt_repair_01",
+    "zh": "维修"
+  },
+  {
+    "key": "ig_hud_stunt_shielddef_01",
+    "zh": "护盾防御"
+  },
+  {
+    "key": "ig_hud_stunt_steal_01",
+    "zh": "抢夺"
+  },
+  {
+    "key": "ig_hud_stunt_teamrepair_01",
+    "zh": "团队维修"
+  },
+  {
+    "key": "ig_hud_stunt_teamshield_01",
+    "zh": "团队护盾"
+  },
+  {
+    "key": "ig_hud_stunt_assist_01",
+    "zh": "助攻"
+  },
+  {
+    "key": "ig_hud_stunt_speedring_01",
+    "zh": "加速环"
+  },
+  {
+    "key": "ig_hud_stunt_supersonic_01",
+    "zh": "超音速"
+  },
+  {
+    "key": "unl_mess_gamemode_01",
+    "zh": "已解锁游戏模式"
+  },
+  {
+    "key": "fe_contr_mouse_01",
+    "zh": "鼠标"
+  },
+  {
+    "key": "fe_contr_keyboard_01",
+    "zh": "键盘"
+  },
+  {
+    "key": "not_restart_01",
+    "zh": "需要重启游戏才能使设置生效。"
+  },
+  {
+    "key": "ig_hud_fragsleft_01",
+    "zh": "距离得分上限还差 %SCORE_LEFT_TOLIMIT% 分。"
+  },
+  {
+    "key": "fe_multi_wait4players_01",
+    "zh": "正在等待其他玩家……"
+  },
+  {
+    "key": "fe_planes_00",
+    "zh": "飞机"
+  },
+  {
+    "key": "fe_fullsize",
+    "zh": "按 %BUTTON% 查看大图"
+  },
+  {
+    "key": "fe_navigation",
+    "zh": "导航"
+  },
+  {
+    "key": "fe_select",
+    "zh": "选择"
+  },
+  {
+    "key": "fe_gamemode",
+    "zh": "游戏模式"
+  },
+  {
+    "key": "fe_track",
+    "zh": "赛道"
+  },
+  {
+    "key": "fe_evalaspect",
+    "zh": "结算项目"
+  },
+  {
+    "key": "fe_track_desc_cany_name_rev",
+    "zh": "大坝（反向）"
+  },
+  {
+    "key": "fe_track_desc_hw01_name_rev",
+    "zh": "潟湖（反向）"
+  },
+  {
+    "key": "fe_track_desc_hw02_name_rev",
+    "zh": "热浪（反向）"
+  },
+  {
+    "key": "fe_track_desc_hw03_name_rev",
+    "zh": "沉船坟场（反向）"
+  },
+  {
+    "key": "fe_track_desc_al01_name_rev",
+    "zh": "雪崩（反向）"
+  },
+  {
+    "key": "fe_track_desc_al02_name_rev",
+    "zh": "炼油海岸（反向）"
+  },
+  {
+    "key": "not_notrankedyet",
+    "zh": "你尚未登上此排行榜。"
+  },
+  {
+    "key": "not_topbottom",
+    "zh": "榜首 / 榜尾"
+  },
+  {
+    "key": "not_top",
+    "zh": "榜首"
+  },
+  {
+    "key": "not_bottom",
+    "zh": "榜尾"
+  },
+  {
+    "key": "not_pguppgdn",
+    "zh": "上一页 / 下一页"
+  },
+  {
+    "key": "fe_laps",
+    "zh": "圈数"
+  },
+  {
+    "key": "fe_length",
+    "zh": "比赛时长"
+  },
+  {
+    "key": "fe_weather",
+    "zh": "天气"
+  },
+  {
+    "key": "fe_arena",
+    "zh": "竞技场"
+  },
+  {
+    "key": "fe_playermatch",
+    "zh": "玩家对战"
+  },
+  {
+    "key": "fe_quickmatch",
+    "zh": "快速比赛"
+  },
+  {
+    "key": "fe_rankedmatch",
+    "zh": "排位赛"
+  },
+  {
+    "key": "fe_selectskin",
+    "zh": "选择涂装"
+  },
+  {
+    "key": "fe_speed",
+    "zh": "速度"
+  },
+  {
+    "key": "fe_contr_speedaxis",
+    "zh": "速度轴"
+  },
+  {
+    "key": "fe_boost",
+    "zh": "喷射推力"
+  },
+  {
+    "key": "fe_accel",
+    "zh": "加速"
+  },
+  {
+    "key": "fe_maneuverability",
+    "zh": "机动性"
+  },
+  {
+    "key": "fe_armor",
+    "zh": "装甲"
+  },
+  {
+    "key": "fe_planedetails",
+    "zh": "飞机详情"
+  },
+  {
+    "key": "fe_players",
+    "zh": "玩家"
+  },
+  {
+    "key": "fe_changetitle",
+    "zh": "更换称号"
+  },
+  {
+    "key": "fr_selectmode",
+    "zh": "选择游戏模式"
+  },
+  {
+    "key": "fe_playermatch_su_timepress",
+    "zh": "计时压力"
+  },
+  {
+    "key": "fe_countdown",
+    "zh": "倒计时"
+  },
+  {
+    "key": "fe_su_timepress_level1",
+    "zh": "低"
+  },
+  {
+    "key": "fe_su_timepress_level2",
+    "zh": "中"
+  },
+  {
+    "key": "fe_su_timepress_level3",
+    "zh": "高"
+  },
+  {
+    "key": "fe_minutes",
+    "zh": "分钟"
+  },
+  {
+    "key": "ig_dm_score_limit_01",
+    "zh": "得分上限"
+  },
+  {
+    "key": "ig_tdm_teamscore_limit_01",
+    "zh": "团队得分上限"
+  },
+  {
+    "key": "fe_leftstick",
+    "zh": "左摇杆"
+  },
+  {
+    "key": "fe_player_list_01",
+    "zh": "玩家列表"
+  },
+  {
+    "key": "fe_team_red",
+    "zh": "红队"
+  },
+  {
+    "key": "fe_team_blu",
+    "zh": "蓝队"
+  },
+  {
+    "key": "fe_showprofile",
+    "zh": "查看个人资料"
+  },
+  {
+    "key": "fe_muteplayer",
+    "zh": "静音"
+  },
+  {
+    "key": "fe_select_plane",
+    "zh": "选择飞机"
+  },
+  {
+    "key": "fe_trackslasharena",
+    "zh": "赛道 / 竞技场"
+  },
+  {
+    "key": "fe_playermatch_lapnr",
+    "zh": "圈数"
+  },
+  {
+    "key": "fe_top_speed",
+    "zh": "极速"
+  },
+  {
+    "key": "fe_yourplane",
+    "zh": "你的飞机"
+  },
+  {
+    "key": "fe_makeprivate",
+    "zh": "将比赛设为私人"
+  },
+  {
+    "key": "store_short_01",
+    "zh": "下载 SkyDrift 试玩版，体验紧张刺激的街机飞行竞速。超不过去，就把对手打下来！"
+  },
+  {
+    "key": "store_long_01",
+    "zh": "驾驶 SkyDrift 专属飞机，在惊险壮观的赛道上竞速。超不过去，就把对手打下来！\n支持单人模式\n最多支持 8 名玩家在线游戏\n所需硬盘空间：XXXX GB\n支持 720p 高清模式\n支持 DUALSHOCK3 手柄振动\n在线多人模式需要网络连接\n支持语言：英语、德语、法语、西班牙语和意大利语"
+  },
+  {
+    "key": "fe_stats_firstplayertime",
+    "zh": "领跑时间"
+  },
+  {
+    "key": "fe_stats_chasenumber",
+    "zh": "追击至击落次数"
+  },
+  {
+    "key": "fe_stats_highest_accuracy",
+    "zh": "最高命中率"
+  },
+  {
+    "key": "fe_stats_avg_accuracy",
+    "zh": "平均命中率"
+  },
+  {
+    "key": "ig_eval_publicenemy",
+    "zh": "全民公敌"
+  },
+  {
+    "key": "ig_eval_mostovertakes",
+    "zh": "超越最多"
+  },
+  {
+    "key": "ig_eval_moststunts",
+    "zh": "特技最多"
+  },
+  {
+    "key": "ig_eval_mostcrashes",
+    "zh": "撞毁最多"
+  },
+  {
+    "key": "ig_eval_mostrings",
+    "zh": "穿环最多"
+  },
+  {
+    "key": "ig_eval_defenderofgame",
+    "zh": "最佳防守"
+  },
+  {
+    "key": "ig_eval_mostpowerups_evaded",
+    "zh": "躲过道具最多"
+  },
+  {
+    "key": "err_mess_signin_foraction",
+    "zh": "需要登录 PlayStation®Network 才能执行此操作。"
+  },
+  {
+    "key": "err_mess_signin_foronlineplay",
+    "zh": "只有联网后才能玩多人模式。"
+  },
+  {
+    "key": "err_mess_disconnected",
+    "zh": "需要连接 Xbox LIVE 才能在线游玩。"
+  },
+  {
+    "key": "err_mess_networkcable",
+    "zh": "网线未连接。"
+  },
+  {
+    "key": "err_mess_connect_foronlineplay",
+    "zh": "连接已断开。"
+  },
+  {
+    "key": "err_mess_profile_permission_req",
+    "zh": "当前玩家资料没有连接 Xbox LIVE 多人游戏的权限。"
+  },
+  {
+    "key": "err_mess_gamelost_or_connection",
+    "zh": "比赛已结束或连接发生故障，请检查网络设置。"
+  },
+  {
+    "key": "not_notenough_players_mainmenu",
+    "zh": "其他玩家已全部离开，即将返回主菜单。"
+  },
+  {
+    "key": "fe_enter",
+    "zh": "回车"
+  },
+  {
+    "key": "fe_space",
+    "zh": "空格"
+  },
+  {
+    "key": "fe_escape",
+    "zh": "Esc"
+  },
+  {
+    "key": "fe_artwork_00",
+    "zh": "美术图集"
+  },
+  {
+    "key": "fe_locked",
+    "zh": "未解锁"
+  },
+  {
+    "key": "fe_arena_cany01_name",
+    "zh": "石骨峡谷"
+  },
+  {
+    "key": "fe_arena_cany01_desc",
+    "zh": "这座竞技场层层深入，越靠近中心，战况越激烈。利用岩石提供的掩体保护自己！"
+  },
+  {
+    "key": "fe_arena_cany02_desc",
+    "zh": "这里地形十分开阔。一场比赛下来，击落的飞机会让它变成名副其实的废料场！"
+  },
+  {
+    "key": "fe_arena_al01_name",
+    "zh": "不明飞行物"
+  },
+  {
+    "key": "fe_arena_al01_desc",
+    "zh": "在坠毁的外星飞船内交战！借助奇特的结构打敌人一个措手不及。"
+  },
+  {
+    "key": "plane_desc_dlc_plane02",
+    "zh": "%DLC_PLANE_NAME_09% 为战斗而生。快速灵活的同时，装甲也很厚实。如果你擅长击落对手、强势突围，这就是你的飞机。"
+  },
+  {
+    "key": "plane_desc_dlc_plane01",
+    "zh": "这架流线型飞机专为速度而生。握住操纵杆，把对手远远甩在起跑线上。入弯时记得刹车，否则很容易撞毁。"
+  },
+  {
+    "key": "plane_desc_fokker_triplane",
+    "zh": "为竞速而改装的老式三翼机。常规极速较低，但喷射推力强劲，机动能力出众。机身比看上去结实，能承受一定伤害，适合善于发挥机型特长的飞行员。"
+  },
+  {
+    "key": "fe_rumble",
+    "zh": "手柄振动"
+  },
+  {
+    "key": "fe_vibration",
+    "zh": "振动"
+  },
+  {
+    "key": "fe_onoff",
+    "zh": "开启 / 关闭"
+  },
+  {
+    "key": "fe_location",
+    "zh": "地点"
+  },
+  {
+    "key": "fe_change_plane",
+    "zh": "更换飞机"
+  },
+  {
+    "key": "fe_circle",
+    "zh": "圆圈"
+  },
+  {
+    "key": "fe_square",
+    "zh": "方块"
+  },
+  {
+    "key": "fe_triangle",
+    "zh": "三角"
+  },
+  {
+    "key": "fe_cross",
+    "zh": "叉号"
+  },
+  {
+    "key": "ig_survive_count",
+    "zh": "坚持 %COUNTDOWN_TIMER%"
+  },
+  {
+    "key": "ig_menu_quit",
+    "zh": "退出到菜单"
+  },
+  {
+    "key": "ig_warmup_count",
+    "zh": "热身 %COUNTDOWN_TIMER%"
+  },
+  {
+    "key": "ig_dlc2_unlocked_startertext",
+    "zh": "感谢购买角斗士扩展包！多人游戏菜单中新增 2 种模式和 6 个场地，可在“帮助与选项”中查看规则和技巧。"
+  },
+  {
+    "key": "ig_dlc2_unlocked_startertext_notfull",
+    "zh": "感谢购买角斗士扩展包！需要购买完整版游戏才能使用此内容。"
+  },
+  {
+    "key": "ig_migrate_start",
+    "zh": "已与主机断开，正在迁移主机……"
+  },
+  {
+    "key": "fe_singleplayer",
+    "zh": "单人游戏"
+  },
+  {
+    "key": "fe_multiplayer",
+    "zh": "多人游戏"
+  },
+  {
+    "key": "ig_exit_confirm",
+    "zh": "确定要退出吗？所有未保存的进度都将丢失。"
+  },
+  {
+    "key": "dlc2_name",
+    "zh": "角斗士扩展包"
+  },
+  {
+    "key": "dlc1_name",
+    "zh": "极限战机扩展包"
+  },
+  {
+    "key": "ig_migrate_end",
+    "zh": "主机迁移结束。"
+  },
+  {
+    "key": "ig_paused",
+    "zh": "已暂停"
+  },
+  {
+    "key": "ig_resuming_game",
+    "zh": "正在继续游戏"
+  },
+  {
+    "key": "ig_trial_end",
+    "zh": "限时试玩已结束"
+  },
+  {
+    "key": "tut_use_acceler",
+    "zh": "按下加速键。"
+  },
+  {
+    "key": "tut_use_brake",
+    "zh": "按下刹车键。"
+  },
+  {
+    "key": "tut_use_missile",
+    "zh": "现在发射导弹！"
+  },
+  {
+    "key": "tut_use_cannon",
+    "zh": "现在使用机炮！"
+  },
+  {
+    "key": "tut_use_shield",
+    "zh": "现在使用护盾！"
+  },
+  {
+    "key": "tut_use_shock",
+    "zh": "现在使用冲击波！"
+  },
+  {
+    "key": "tut_use_repair",
+    "zh": "现在使用维修！"
+  },
+  {
+    "key": "tut_use_mine",
+    "zh": "现在布置空雷！"
+  },
+  {
+    "key": "ig_back_to_multi_menu",
+    "zh": "返回多人游戏菜单"
+  },
+  {
+    "key": "fe_event",
+    "zh": "赛事"
+  },
+  {
+    "key": "ig_voteend_intermission",
+    "zh": "投票结束，进入中场休息……"
+  },
+  {
+    "key": "ig_finish_count",
+    "zh": "完赛 %COUNTDOWN_TIMER%"
+  },
+  {
+    "key": "ig_remaining_count",
+    "zh": "剩余 %COUNTDOWN_TIMER%"
+  },
+  {
+    "key": "ig_ending_count",
+    "zh": "结束 %COUNTDOWN_TIMER%"
+  },
+  {
+    "key": "ig_arena_left_mess",
+    "zh": "已离开竞技场，请立即掉头！"
+  },
+  {
+    "key": "ig_turn_back",
+    "zh": "立即掉头！"
+  },
+  {
+    "key": "ig_arena_left_simple",
+    "zh": "已离开竞技场"
+  },
+  {
+    "key": "ig_mess_tdm_tip_02",
+    "zh": "击落敌机可为团队得分。任一队达到得分上限或时间用尽时，比赛结束。"
+  },
+  {
+    "key": "ig_scorelimit_approaching",
+    "zh": "即将达到得分上限……"
+  },
+  {
+    "key": "ig_scorelimit_reached",
+    "zh": "已达到得分上限。"
+  },
+  {
+    "key": "ig_hud_stunt_survive_01",
+    "zh": "存活"
+  },
+  {
+    "key": "fe_stunt_desc_survive",
+    "zh": "在生存淘汰赛中撑过一轮。"
+  },
+  {
+    "key": "err_mess_networkconn",
+    "zh": "与 Steam 的连接已断开。重新连接后才能使用多人模式。"
+  },
+  {
+    "key": "fe_leaderboard_totalrecords",
+    "zh": "此排行榜上的总记录数"
+  },
+  {
+    "key": "fe_filter",
+    "zh": "筛选"
+  },
+  {
+    "key": "not_press_start",
+    "zh": "按回车继续"
+  },
+  {
+    "key": "err_mess_notenoughspace",
+    "zh": "硬盘空间不足。创建数据至少还需要 %REQUIRED_DISKSPACE% MB。请退出游戏并清理所需空间。"
+  },
+  {
+    "key": "err_mess_installcorrupted",
+    "zh": "游戏文件已损坏，游戏即将关闭。请重新安装游戏后再游玩。"
+  },
+  {
+    "key": "fe_statistics_00",
+    "zh": "统计"
+  },
+  {
+    "key": "medal_11_cond",
+    "zh": "赢得一场比赛，并在比赛 %STARTTOFINISH_PERC%％ 的时间里保持领先。"
+  },
+  {
+    "key": "err_mess_multistart_error_01",
+    "zh": "暂时无法加入游戏，请稍后再试。"
+  },
+  {
+    "key": "not_exitnow",
+    "zh": "游戏即将退出。"
+  },
+  {
+    "key": "ig_mess_teleportingback",
+    "zh": "正在传回……"
+  },
+  {
+    "key": "tut_mess_death_01",
+    "zh": "撞毁后几乎会立即重生，你可以继续比赛。"
+  },
+  {
+    "key": "presence_inactive",
+    "zh": "闲置"
+  },
+  {
+    "key": "presence_campaign_event",
+    "zh": "正在进行战役第 %STAGE_NUMBER% 阶段\n%GAME_MODE%"
+  },
+  {
+    "key": "presence_main_menu",
+    "zh": "在主菜单中"
+  },
+  {
+    "key": "presence_lobby_wait4players",
+    "zh": "在多人游戏大厅中。\n正在等待玩家。"
+  },
+  {
+    "key": "presence_lobby_settingup",
+    "zh": "在多人游戏大厅中。\n正在设置比赛。"
+  },
+  {
+    "key": "presence_multi_intermission",
+    "zh": "在多人游戏中。\n中场休息。"
+  },
+  {
+    "key": "presence_tutorial",
+    "zh": "正在学习飞行教程。"
+  },
+  {
+    "key": "presence_multi_event",
+    "zh": "多人 %GAME_MODE%\n%TRACK_NAME%"
+  },
+  {
+    "key": "fe_helpandoptions_notinspeedrace",
+    "zh": "极速竞速模式中不可用"
+  },
+  {
+    "key": "fe_desc_gm_tdm_short",
+    "zh": "团队死斗"
+  },
+  {
+    "key": "tut_mess_death_02",
+    "zh": "敌机会试图击落你。通过机动飞行和使用防御道具来保护自己。"
+  },
+  {
+    "key": "tut_mess_death_03",
+    "zh": "被击落后很快就会重生，可以立刻反击。"
+  },
+  {
+    "key": "tut_mess_death_04",
+    "zh": "飞机爆炸后只需稍等片刻，就会重生并重返战场。"
+  },
+  {
+    "key": "ig_mess_sr_tip_03",
+    "zh": "根据飞机和自己的飞行习惯，找到穿越加速环的最佳路线。"
+  },
+  {
+    "key": "fe_menp_03_subt",
+    "zh": "查看可下载内容。即将打开 Steam 商店。"
+  },
+  {
+    "key": "fe_menp_10_subt",
+    "zh": "与其他飞行员在线竞速。"
+  },
+  {
+    "key": "fe_leadboard_05",
+    "zh": "玩家 ID"
+  },
+  {
+    "key": "fe_leadboard_13",
+    "zh": "查看玩家资料"
+  },
+  {
+    "key": "ig_mess_lead_02",
+    "zh": "你已升至第一名。"
+  },
+  {
+    "key": "ig_mess_lead_03",
+    "zh": "你现在是第一名。"
+  },
+  {
+    "key": "ig_mess_lastlap_02",
+    "zh": "还剩一圈。"
+  },
+  {
+    "key": "ig_mess_lastlap_03",
+    "zh": "进入最后一圈。"
+  },
+  {
+    "key": "ig_mess_lastlap_04",
+    "zh": "最后一圈！"
+  },
+  {
+    "key": "ig_mess_su_lastround_02",
+    "zh": "最后一轮。"
+  },
+  {
+    "key": "ig_mess_su_eliminated_02",
+    "zh": "已淘汰！"
+  },
+  {
+    "key": "ig_mess_su_warn_02",
+    "zh": "你正处于淘汰位置，快超越一名对手！"
+  },
+  {
+    "key": "ig_mess_su_warn_03",
+    "zh": "你是最后一名，快赶上去！"
+  },
+  {
+    "key": "ig_mess_su_close_02",
+    "zh": "太险了"
+  },
+  {
+    "key": "ig_mess_su_lastround_03",
+    "zh": "进入最后一轮！"
+  },
+  {
+    "key": "ig_mess_su_close_03",
+    "zh": "险些被淘汰"
+  },
+  {
+    "key": "ig_mess_redlead_02",
+    "zh": "红队领先"
+  },
+  {
+    "key": "ig_mess_blulead_02",
+    "zh": "蓝队领先"
+  },
+  {
+    "key": "ig_mess_su_warn_04",
+    "zh": "如果仍处于末位，你将被淘汰！"
+  },
+  {
+    "key": "ig_mess_su_eliminated_03",
+    "zh": "出局！"
+  },
+  {
+    "key": "ig_mess_su_lastround_04",
+    "zh": "最后一轮！"
+  },
+  {
+    "key": "ig_mess_lastlap_05",
+    "zh": "还有一圈！"
+  },
+  {
+    "key": "ig_mess_su_warn_05",
+    "zh": "超越一名对手，避免被淘汰！"
+  },
+  {
+    "key": "ig_mess_su_close_04",
+    "zh": "赶上了！"
+  },
+  {
+    "key": "ig_mess_convert_to_boost_01",
+    "zh": "转换道具以补充喷射能量。"
+  },
+  {
+    "key": "ig_mess_wrongway",
+    "zh": "方向错误"
+  },
+  {
+    "key": "fe_mess_joininggame",
+    "zh": "正在加入游戏，请稍候……"
+  },
+  {
+    "key": "fe_level",
+    "zh": "等级"
+  },
+  {
+    "key": "ig_eval_stunts",
+    "zh": "特技"
+  },
+  {
+    "key": "ig_eval_overtakes",
+    "zh": "超越"
+  },
+  {
+    "key": "fe_mainmenu",
+    "zh": "主菜单"
+  },
+  {
+    "key": "fe_thanksforbuying_startscreen",
+    "zh": "感谢购买 SkyDrift。"
+  },
+  {
+    "key": "fe_applychanges",
+    "zh": "应用更改"
+  },
+  {
+    "key": "fe_discardchanges",
+    "zh": "放弃更改"
+  },
+  {
+    "key": "fe_trial_upsell_intro",
+    "zh": "购买完整版，体验全新的飞行竞速……"
+  },
+  {
+    "key": "fe_trial_upsell_skydrift",
+    "zh": "SkyDrift！"
+  },
+  {
+    "key": "fe_trial_upsell_fullgame",
+    "zh": "完整版内容包括……"
+  },
+  {
+    "key": "fe_trial_upsell_07",
+    "zh": "6 条赛道"
+  },
+  {
+    "key": "fe_trial_upsell_powerup",
+    "zh": "6 种道具"
+  },
+  {
+    "key": "fe_trial_upsell_endtext",
+    "zh": "还有紧张刺激的飞行竞速。超不过去，就把对手打下来！"
+  },
+  {
+    "key": "fe_trial_upsell_speedrace",
+    "zh": "极速竞速：这场比赛没有武器。多穿过加速环，甩开对手！"
+  },
+  {
+    "key": "fe_trial_upsell_survivor",
+    "zh": "生存淘汰：不要掉到最后一名。撑过最后一轮即获胜！"
+  },
+  {
+    "key": "fe_trial_upsell_tracks",
+    "zh": "三处不同地形，30 多场赛事"
+  },
+  {
+    "key": "fe_general",
+    "zh": "常规"
+  },
+  {
+    "key": "ig_mess_trackleft_teleportingback",
+    "zh": "已偏离赛道，正在传回……"
+  },
+  {
+    "key": "ig_mess_chase_01",
+    "zh": "追击至击落"
+  },
+  {
+    "key": "fe_finalchallenge",
+    "zh": "最终挑战"
+  },
+  {
+    "key": "fe_atmosphere",
+    "zh": "天气环境"
+  },
+  {
+    "key": "fe_loading",
+    "zh": "正在加载……"
+  },
+  {
+    "key": "fe_trial_timeleft",
+    "zh": "剩余试玩时间："
+  },
+  {
+    "key": "fe_trial_expired",
+    "zh": "试玩已结束。"
+  },
+  {
+    "key": "fe_howto_boost+score_00",
+    "zh": "喷射与得分"
+  },
+  {
+    "key": "tut_mess_40",
+    "zh": "你可以同时携带两种不同的道具。现在拾取两种道具！"
+  },
+  {
+    "key": "tut_mess_05",
+    "zh": "用 %LEFT_STICK% 操控飞机。"
+  },
+  {
+    "key": "tut_mess_06",
+    "zh": "用 %BUTTON_RT% 加速。"
+  },
+  {
+    "key": "tut_mess_07",
+    "zh": "用 %BUTTON_LT% 减速。"
+  },
+  {
+    "key": "tut_mess_17",
+    "zh": "贴地飞行可以积攒喷射能量。飞得越久，能量越多。"
+  },
+  {
+    "key": "tut_mess_18",
+    "zh": "沿赛道飞行。偏离赛道后，你会被传回。"
+  },
+  {
+    "key": "tut_mess_34",
+    "zh": "恭喜，你已完成在 SkyDrift 中的第一圈！"
+  },
+  {
+    "key": "tut_mess_36",
+    "zh": "飞过道具图标即可拾取。现在去拾取一个。"
+  },
+  {
+    "key": "tut_mess_38",
+    "zh": "按 %BUTTON_X% 使用道具。现在试试！"
+  },
+  {
+    "key": "tut_mess_41",
+    "zh": "按 %BUTTON_Y% 可以切换当前道具。"
+  },
+  {
+    "key": "tut_mess_43",
+    "zh": "转换道具可以补充喷射能量。现在按 %BUTTON_B% 试试！"
+  },
+  {
+    "key": "tut_mess_45",
+    "zh": "再次拾取同种道具，即可将它升到二级。"
+  },
+  {
+    "key": "tut_mess_49",
+    "zh": "只要弹药充足，按住 %BUTTON_X% 就能让机炮持续射击。现在打光弹药！"
+  },
+  {
+    "key": "tut_mess_51",
+    "zh": "飞机受损时，可用维修道具恢复耐久。现在用一次维修。"
+  },
+  {
+    "key": "tut_mess_52",
+    "zh": "冲击波会伤害并减速周围敌机。现在使用冲击波！"
+  },
+  {
+    "key": "tut_mess_shockdefense",
+    "zh": "冲击波也能摧毁来袭导弹和附近的空雷。等它们靠近后再释放。"
+  },
+  {
+    "key": "tut_mess_53",
+    "zh": "使用空雷道具，给身后的敌机留一份会爆炸的礼物。现在布置一枚空雷！"
+  },
+  {
+    "key": "tut_mess_56",
+    "zh": "穿越加速环时喷射，可以达到音速。"
+  },
+  {
+    "key": "tut_mess_57",
+    "zh": "入弯太快时，记得减速！"
+  },
+  {
+    "key": "fe_leaderboard_friendsnotranked",
+    "zh": "你的好友尚未登上此排行榜。"
+  },
+  {
+    "key": "fe_howto_stunts_00",
+    "zh": "特技"
+  },
+  {
+    "key": "fe_howto_stunts_hug",
+    "zh": "贴近飞行"
+  },
+  {
+    "key": "fe_howto_stunts_hug_desc",
+    "zh": "长时间紧贴地形飞行。"
+  },
+  {
+    "key": "fe_howto_stunts_draft",
+    "zh": "尾流跟飞"
+  },
+  {
+    "key": "fe_howto_stunts_draft_desc",
+    "zh": "紧贴其他飞机的尾部飞行。"
+  },
+  {
+    "key": "fe_howto_stunts_crossing",
+    "zh": "交错飞行"
+  },
+  {
+    "key": "fe_howto_stunts_crossing_desc",
+    "zh": "在彼此靠近的障碍物之间飞过。"
+  },
+  {
+    "key": "fe_howto_stunts_overtake",
+    "zh": "超越"
+  },
+  {
+    "key": "fe_howto_stunts_highfive",
+    "zh": "擦肩而过"
+  },
+  {
+    "key": "fe_howto_stunts_highfive_desc",
+    "zh": "与另一名玩家迎面交会时近距离擦过。"
+  },
+  {
+    "key": "fe_howto_stunts_chasetodeath",
+    "zh": "追击至击落"
+  },
+  {
+    "key": "fe_howto_stunts_chasetodeath_desc",
+    "zh": "攻击对手后迫使对方撞毁。"
+  },
+  {
+    "key": "fe_howto_stunts_kill_cannon",
+    "zh": "机炮击落"
+  },
+  {
+    "key": "fe_howto_stunts_kill_cannon_desc",
+    "zh": "使用机炮道具击落对手。"
+  },
+  {
+    "key": "fe_howto_stunts_kill_missile",
+    "zh": "导弹击落"
+  },
+  {
+    "key": "fe_howto_stunts_kill_missile_desc",
+    "zh": "使用导弹道具击落对手。"
+  },
+  {
+    "key": "fe_howto_stunts_kill_shock",
+    "zh": "冲击波击落"
+  },
+  {
+    "key": "fe_howto_stunts_kill_shock_desc",
+    "zh": "使用冲击波道具击落对手。"
+  },
+  {
+    "key": "fe_howto_stunts_kill_mine",
+    "zh": "空雷击落"
+  },
+  {
+    "key": "fe_howto_stunts_kill_mine_desc",
+    "zh": "使用空雷道具击落对手。"
+  },
+  {
+    "key": "fe_howto_stunts_damage",
+    "zh": "伤害"
+  },
+  {
+    "key": "fe_howto_stunts_damage_desc",
+    "zh": "用道具对另一名玩家造成伤害。"
+  },
+  {
+    "key": "fe_howto_stunts_counter",
+    "zh": "反制"
+  },
+  {
+    "key": "fe_howto_stunts_counter_desc",
+    "zh": "在空雷或导弹附近使用冲击波，摧毁它们。"
+  },
+  {
+    "key": "fe_howto_stunts_repair",
+    "zh": "维修"
+  },
+  {
+    "key": "fe_howto_stunts_repair_desc",
+    "zh": "在受损后维修自己的飞机。"
+  },
+  {
+    "key": "fe_howto_stunts_shielddef",
+    "zh": "护盾防御"
+  },
+  {
+    "key": "fe_howto_stunts_shielddef_desc",
+    "zh": "使用护盾抵挡攻击。"
+  },
+  {
+    "key": "fe_howto_stunts_steal",
+    "zh": "抢夺"
+  },
+  {
+    "key": "fe_howto_stunts_steal_desc",
+    "zh": "赶在另一名玩家之前拾取道具。"
+  },
+  {
+    "key": "fe_howto_stunts_teamrepair",
+    "zh": "团队维修"
+  },
+  {
+    "key": "fe_howto_stunts_teamrepair_desc",
+    "zh": "在团队死斗中维修队友的飞机。"
+  },
+  {
+    "key": "fe_howto_stunts_teamshield",
+    "zh": "团队护盾"
+  },
+  {
+    "key": "fe_howto_stunts_teamshield_desc",
+    "zh": "在团队死斗中用护盾保护队友。"
+  },
+  {
+    "key": "fe_howto_stunts_assist",
+    "zh": "助攻"
+  },
+  {
+    "key": "fe_howto_stunts_assist_desc",
+    "zh": "对敌机造成伤害，随后由另一名玩家将其击落。"
+  },
+  {
+    "key": "fe_howto_stunts_speedring",
+    "zh": "加速环"
+  },
+  {
+    "key": "fe_howto_stunts_speedring_desc",
+    "zh": "穿过一个或多个加速环。"
+  },
+  {
+    "key": "fe_howto_stunts_supersonic",
+    "zh": "超音速"
+  },
+  {
+    "key": "fe_howto_stunts_supersonic_desc",
+    "zh": "突破音障。"
+  },
+  {
+    "key": "fe_inviteparty",
+    "zh": "邀请组队成员"
+  },
+  {
+    "key": "fe_joinparty",
+    "zh": "加入我的队伍"
+  },
+  {
+    "key": "fe_quit",
+    "zh": "退出"
+  },
+  {
+    "key": "tut_mess_pu_cannon",
+    "zh": "现在拾取机炮道具！"
+  },
+  {
+    "key": "tut_mess_pu_missile",
+    "zh": "现在拾取导弹道具！"
+  },
+  {
+    "key": "tut_mess_pu_shock",
+    "zh": "现在拾取冲击波道具！"
+  },
+  {
+    "key": "tut_mess_pu_shield",
+    "zh": "现在拾取护盾道具！"
+  },
+  {
+    "key": "tut_mess_pu_mine",
+    "zh": "现在拾取空雷道具！"
+  },
+  {
+    "key": "tut_mess_pu_repair",
+    "zh": "现在拾取维修道具！"
+  },
+  {
+    "key": "fe_returnedtostartscreen",
+    "zh": "你已返回标题画面。"
+  },
+  {
+    "key": "err_mess_profilesave",
+    "zh": "SkyDrift 暂时无法保存游戏进度和设置。"
+  },
+  {
+    "key": "err_mess_profileread",
+    "zh": "SkyDrift 暂时无法读取游戏进度和设置。"
+  },
+  {
+    "key": "fe_leaderboard_all",
+    "zh": "全部"
+  },
+  {
+    "key": "tut_mess_skiptonext",
+    "zh": "你可以继续飞行，练习刚学到的内容，也可以按 %BUTTON_BACK% 进入下一课。"
+  },
+  {
+    "key": "tut_mess_skiptutorial",
+    "zh": "你可以继续飞行，练习刚学到的内容，也可以按 %BUTTON_BACK% 结束教程。"
+  },
+  {
+    "key": "tut_mess_premissile",
+    "zh": "接下来将学习如何使用每种道具。"
+  },
+  {
+    "key": "fe_private_public",
+    "zh": "私人 / 公开"
+  },
+  {
+    "key": "fe_contr_knifeleft",
+    "zh": "向左侧飞"
+  },
+  {
+    "key": "fe_contr_kniferight",
+    "zh": "向右侧飞"
+  },
+  {
+    "key": "fe_contr_knifeaxis",
+    "zh": "侧飞轴"
+  },
+  {
+    "key": "fe_leavelobby_confirm",
+    "zh": "确定要离开大厅吗？"
+  },
+  {
+    "key": "ig_exit_confirm_multi",
+    "zh": "确定要退出吗？这会结束你的多人游戏。"
+  },
+  {
+    "key": "fe_singleslashmultiplayer",
+    "zh": "单人 / 多人"
+  },
+  {
+    "key": "fe_up_button",
+    "zh": "上"
+  },
+  {
+    "key": "fe_down_button",
+    "zh": "下"
+  },
+  {
+    "key": "fe_leaderboard_myrank",
+    "zh": "我的排名"
+  },
+  {
+    "key": "ig_mess_redlead_01",
+    "zh": "红队取得领先"
+  },
+  {
+    "key": "ig_mess_blulead_01",
+    "zh": "蓝队取得领先"
+  },
+  {
+    "key": "ig_mess_sr_tip_01",
+    "zh": "穿过加速环提升速度！"
+  },
+  {
+    "key": "tut_mess_02",
+    "zh": "第一课将介绍基本飞行操作。"
+  },
+  {
+    "key": "badge_01_cond_post",
+    "zh": "已用导弹累计击落 %ROCKETRANGER_CURRENTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_02_cond_post",
+    "zh": "已累计完成 %STUNTMAN_CURRENTBADGENR% 次特技。"
+  },
+  {
+    "key": "badge_03_cond_post",
+    "zh": "已用机炮累计击落 %FIGHTERACE_CURRENTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_04_cond_post",
+    "zh": "已用冲击波累计击落 %SHOCKER_CURRENTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_05_cond_post",
+    "zh": "已使用维修 %MECHANIC_CURRENTBADGENR% 次。"
+  },
+  {
+    "key": "badge_06_cond_post",
+    "zh": "已用空雷累计击落 %DEDICATEDMINER_CURRENTBADGENR% 架敌机。"
+  },
+  {
+    "key": "badge_07_cond_post",
+    "zh": "已用护盾累计抵挡 %UNPENETRABLE_CURRENTBADGENR% 点伤害。"
+  },
+  {
+    "key": "badge_08_cond_post",
+    "zh": "已累计飞行 %FREQFLYER_CURRENTBADGENR% 小时。"
+  },
+  {
+    "key": "badge_09_cond_post",
+    "zh": "已将 %WASTEMAN_CURRENTBADGENR% 个道具转换为喷射能量。"
+  },
+  {
+    "key": "badge_10_cond_post",
+    "zh": "已累计贴地飞行 %HOVER_CURRENTBADGENR% 米。"
+  },
+  {
+    "key": "badge_11_cond_post",
+    "zh": "已用同一架飞机承受 %DURAL_CURRENTBADGENR% 点伤害而未坠毁。"
+  },
+  {
+    "key": "badge_12_cond_post",
+    "zh": "已持续喷射 %AFTERBURNER_CURRENTBADGENR% 秒。"
+  },
+  {
+    "key": "badge_13_cond_post",
+    "zh": "已在未被击落的情况下连续击落三名对手，累计 %SERIALKILLER_CURRENTBADGENR% 次。"
+  },
+  {
+    "key": "badge_14_cond_post",
+    "zh": "已累计喷射 %BOOSTERPACK_CURRENTBADGENR% 分钟。"
+  },
+  {
+    "key": "badge_15_cond_post",
+    "zh": "已赢得 %HAILVICTOR_CURRENTBADGENR% 场在线比赛。"
+  },
+  {
+    "key": "medal_01_cond_post",
+    "zh": "已赢得一场道具竞速。"
+  },
+  {
+    "key": "medal_02_cond_post",
+    "zh": "已赢得一场极速竞速。"
+  },
+  {
+    "key": "medal_03_cond_post",
+    "zh": "已用冲击波摧毁一枚空雷。"
+  },
+  {
+    "key": "medal_04_cond_post",
+    "zh": "已用冲击波摧毁一枚导弹。"
+  },
+  {
+    "key": "medal_05_cond_post",
+    "zh": "已在布设空雷后 %INSTANTSUPRISE_SECONDS% 秒内用该空雷击落一名玩家。"
+  },
+  {
+    "key": "medal_06_cond_post",
+    "zh": "已产生至少 %BOOMER_BOOMNR% 次音爆。"
+  },
+  {
+    "key": "medal_07_cond_post",
+    "zh": "已更换飞机涂装。"
+  },
+  {
+    "key": "medal_08_cond_post",
+    "zh": "已在所有赛道上赢得比赛。"
+  },
+  {
+    "key": "medal_10_cond_post",
+    "zh": "已在首圈结束时位列末位的情况下赢得比赛。"
+  },
+  {
+    "key": "medal_11_cond_post",
+    "zh": "已赢得一场比赛，并在比赛 %STARTTOFINISH_PERC%％ 的时间里保持领先。"
+  },
+  {
+    "key": "medal_12_cond_post",
+    "zh": "已在未使用道具的情况下赢得一场比赛。"
+  },
+  {
+    "key": "medal_13_cond_post",
+    "zh": "已在单场比赛中撞毁 %CRASHTEST_CRASHNR% 次。"
+  },
+  {
+    "key": "medal_14_cond_post",
+    "zh": "已在最后 %HOPEDIES_SECONDSLEFT% 秒超越第一名，并赢得一场生存淘汰赛。"
+  },
+  {
+    "key": "medal_15_cond_post",
+    "zh": "已在被击落后 %SWEETREVENGE_SECONDS% 秒内击落对方。"
+  },
+  {
+    "key": "medal_16_cond_post",
+    "zh": "已在不使用道具的情况下躲开一枚来袭导弹。"
+  },
+  {
+    "key": "medal_17_cond_post",
+    "zh": "已在一场八人在线赛事中将每名对手至少击落一次。"
+  },
+  {
+    "key": "medal_18_cond_post",
+    "zh": "已用一个普通或强化机炮道具击落 %GUNSLINGER_KILLSNR% 名玩家。"
+  },
+  {
+    "key": "medal_21_cond_post",
+    "zh": "已完成一场至少超越对手 %OVERTAKEFRENZY_OVERTAKESNR% 次的比赛。"
+  },
+  {
+    "key": "medal_25_cond_post",
+    "zh": "已在一场在线赛事中拾取最多道具。"
+  },
+  {
+    "key": "medal_26_cond_post",
+    "zh": "已在一场在线赛事中完成最多特技。"
+  },
+  {
+    "key": "fe_mess_enteringlobby",
+    "zh": "正在进入大厅，请稍候……"
+  },
+  {
+    "key": "ig_mess_more_single_events_available",
+    "zh": "战役中还有尚未完成的赛事。可以继续挑战，也可以体验在线比赛！"
+  },
+  {
+    "key": "fe_vote_newplayermatch",
+    "zh": "%MATCHCREATOR_NAME% 创建了玩家对战"
+  },
+  {
+    "key": "mess_hostsettingup",
+    "zh": "其他玩家正在等待你设置比赛。"
+  },
+  {
+    "key": "mess_playermatch_setup_inprogress",
+    "zh": "正在设置玩家对战"
+  },
+  {
+    "key": "fe_custommatch",
+    "zh": "自定义比赛"
+  },
+  {
+    "key": "fe_vote_newcustommatch",
+    "zh": "%MATCHCREATOR_NAME% 创建了自定义比赛"
+  },
+  {
+    "key": "mess_custommatch_setup_inprogress",
+    "zh": "正在设置自定义比赛"
+  },
+  {
+    "key": "fe_credits_full",
+    "zh": "<CENTER>\n\n<img src='drs_logo' width=\"200\" height=\"200\" align='center'>\n\n\n\n\n\n\n\n\n\n\n<font face='Bauer' size='16' color='#FEA800'>首席执行官</font>\n<b>András Peller</b>\n\n\n<font face='Bauer' size='16' color='#FEA800'>执行制作人</font>\n<b>György Gattyán</b>\n\n\n<font face='Bauer' size='24' color='#FEA800'>开发</font>\n<b>\n\n<font face='Bauer' size='16' color='#FEA800'>工作室总监</font>\nAntal Ruttmayer\n\n<font face='Bauer' size='16' color='#FEA800'>制作人</font>\nPéter Nyester\n\n<font face='Bauer' size='16' color='#FEA800'>项目经理</font>\nZoltán Kovács\n\n<font face='Bauer' size='20' color='#FEA800'>设计</font>\n<img src='design_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>主设计师</font>\nTibor Pongrácz\n\n<font face='Bauer' size='16' color='#FEA800'>游戏设计</font>\nJános Derzsi\nLászló Domján\nAttila Farkas\nPéter Petrekovits\nBotond Szalacsi\nCsaba Tóth\nZoltán Viola\n\n<font face='Bauer' size='16' color='#FEA800'>设计支持</font>\nBalázs Andrássy\nViktor Spitzmüller\n\n<font face='Bauer' size='20' color='#FEA800'>程序</font>\n<img src='code_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>主程序员</font>\nKrisztián Márta\n\n<font face='Bauer' size='16' color='#FEA800'>游戏程序</font>\nLászló Blaskovics\nÁrpád Kiss\nTamás Kőrözsi\nCsaba Sőregi\n\n<font face='Bauer' size='20' color='#FEA800'>美术</font>\n<img src='art_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>主美术</font>\nTibor Rácz\n\n<font face='Bauer' size='16' color='#FEA800'>美术</font>\nAndrás Bakai\nTamás Fodor\nZoltán Horváth\nBalázs Kalázdi\nFerenc Kiss\nAndré Schreiber\n\n<font face='Bauer' size='16' color='#FEA800'>美术支持</font>\nJános Gárdos\nTamás Geréb\nPéter Sallai\nZsolt Varga\n\n<font face='Bauer' size='20' color='#FEA800'>测试</font>\n<img src='test_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>资深测试员</font>\nRajmund Balla\n\n<font face='Bauer' size='16' color='#FEA800'>测试人员</font>\nBalázs Bobák\nPéter Ligeti\nSándor Mezei\nKristóf Rab\nZsófia Szalay\nGábor Telekesi\n\n<font face='Bauer' size='20' color='#FEA800'>声音</font>\n<img src='sound_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>作曲</font>\nTamás Kreiner\nErvin Nagy\n\n<font face='Bauer' size='16' color='#FEA800'>混音与母带</font>\nPál Kis\n\n<font face='Bauer' size='16' color='#FEA800'>吉他</font>\nAndrás Suri\n\n<font face='Bauer' size='16' color='#FEA800'>声音设计</font>\nTamás Kreiner\n\n<font face='Bauer' size='20' color='#FEA800'>技术</font>\n<img src='technology_icon' align='center'>\n\n<font face='Bauer' size='20' color='#FEA800'>技术团队</font>\n\n<font face='Bauer' size='16' color='#FEA800'>技术总监</font>\nFerenc Szabó\n\n<font face='Bauer' size='16' color='#FEA800'>主程序员</font>\nAndrás Csikvári\n\n<font face='Bauer' size='16' color='#FEA800'>3D 引擎</font>\nPéter Ádám Kóródi\nKrisztián Márta\nFerenc Pintér\nBalázs Török\nBalázs Vasvári\n\n<font face='Bauer' size='16' color='#FEA800'>核心系统</font>\nJános Kistamás\nMilán László\nTibor Székely\n\n<font face='Bauer' size='16' color='#FEA800'>编辑器</font>\nGábor Bodács\nÁgnes Kerti\nViktor Spitzmüller\n\n<font face='Bauer' size='16' color='#FEA800'>特效系统</font>\nÁrpád Kiss\n\n<font face='Bauer' size='16' color='#FEA800'>质量保证</font>\nKristóf Rab\n\n<font face='Bauer' size='24' color='#FEA800'>发行</font>\n<img src='publishing_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>总经理</font>\nGábor Kádi\nBalázs Horváth\n\n<font face='Bauer' size='16' color='#FEA800'>市场与公关</font>\nCsaba Kordován\n\n<font face='Bauer' size='16' color='#FEA800'>商务拓展</font>\nBalázs Bodócs\n\n<font face='Bauer' size='20' color='#FEA800'>质量保证</font>\n<img src='qa_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>产品服务与质量保证经理</font>\nGergely Szilágyi\n\n<font face='Bauer' size='16' color='#FEA800'>产品服务与质量保证主管</font>\nZoltán Kozma\nGábor Ortutay\n\n<font face='Bauer' size='16' color='#FEA800'>质量测试员</font>\nZsolt Heiczinger\nPéter Horváth\nTamás Horváth\nGyörgy Kunosi\nMáté Matuszka\nZsófia Szalay\n\n<font face='Bauer' size='20' color='#FEA800'>支持</font>\n<img src='support_icon' align='center'>\n\n<font face='Bauer' size='16' color='#FEA800'>法务</font>\nDr. Tímea Fejes\n\n<font face='Bauer' size='16' color='#FEA800'>行政与支持</font>\nVioletta Bánfi\n\n<font face='Bauer' size='16' color='#FEA800'>社区管理</font>\nÁkos Kota\n\n<font face='Bauer' size='16' color='#FEA800'>发行顾问</font>\nRisa Cohen\nRebecka Coutaz\nClemens Wangerin\nTérence Mosca\nTeut Weidemann\n\n<font face='Bauer' size='16' color='#FEA800'>网站</font>\nTwisted Tribe\n\n<font face='Bauer' size='16' color='#FEA800'>后台运营经理</font>\nGergely Kutenics\n\n<font face='Bauer' size='16' color='#FEA800'>办公室管理</font>\nKati Zsichla\nGabriella Kerényi\n\n<font face='Bauer' size='16' color='#FEA800'>系统管理</font>\nSándor Földi\nMárton Snieder\nDávid Czirják\n\n<font face='Bauer' size='16' color='#FEA800'>办公室助理</font>\nJudit Villányi\n\n<font face='Bauer' size='16' color='#FEA800'>人力资源经理</font>\nBeatrix Révhelyi\n\n<font face='Bauer' size='16' color='#FEA800'>人力资源助理</font>\nKata Nóra Zsidek\n\n<font face='Bauer' size='24' color='#FEA800'>本地化</font>\n<img src='localization_icon' align='center'>\n\n<font face='Bauer' size='20' color='#FEA800'>QLOC S.A.</font>\n\n<font face='Bauer' size='16' color='#FEA800'>总经理</font>\nAdam Piesiak\n\n<font face='Bauer' size='16' color='#FEA800'>商务拓展经理</font>\nPaweł Grzywaczewski\nMarta Olejniczak\n\n<font face='Bauer' size='16' color='#FEA800'>资深本地化项目经理</font>\nAlan Orman\n\n<font face='Bauer' size='16' color='#FEA800'>本地化经理</font>\nGrzegorz Hodała\nMarcin Król\n\n<font face='Bauer' size='24' color='#FEA800'>录音与配音演员</font>\n\n<font face='Bauer' size='20' color='#FEA800'>Wave Generation Inc</font>\n英语：\nAndreas Apergis\n\n<font face='Bauer' size='20' color='#FEA800'>Synthesis Global Solutions SA</font>\n法语：\nJean-François Bordier\n\n意大利语：\nGianni Quillico\n\n德语：\nJürgen Holdorf\n\n西班牙语：\nJuan Navarro\n\n<font face='Bauer' size='16' color='#FEA800'>法语、意大利语、德语和西班牙语本地化测试</font>\n\n<font face='Bauer' size='20' color='#FEA800'>Anakan GmbH</font>\n\n<font face='Bauer' size='16' color='#FEA800'>功能测试</font>\n\n<font face='Bauer' size='20' color='#FEA800'>GlobalStep LLC</font>\n\n<font face='Bauer' size='16' color='#FEA800'>首席执行官兼总裁</font>\nGagan Ahluwalia\n\n<font face='Bauer' size='16' color='#FEA800'>项目经理</font>\nSumit Arora\n\n<font face='Bauer' size='16' color='#FEA800'>团队主管</font>\nVed Naidu\n\n<font face='Bauer' size='16' color='#FEA800'>测试工程师</font>\nRahul Saini\nChinmay Lotlikar\n\n<font face='Bauer' size='24' color='#FEA800'>3D 美术外包</font>\n<img src='outsourcing_icon' align='center'>\n\n<font face='Bauer' size='20' color='#FEA800'>Game Armada</font>\nBalázs Gáspár\nZoltán Nagy\nAttila Lázár\nCsaba Vékony\n\n<font face='Bauer' size='20' color='#FEA800'>特别鸣谢</font>\n<img src='specialthanks_icon' align='center'>\nTheodore Reiker, Nick Burcombe, Christoph Husse, Evaldas Jocys, Robert Krawczyk\n\n\n</b>\n\n<img src='physx_logo' align='center'>\n\n<CENTER/>"
+  },
+  {
+    "key": "fe_loadscr_gen_01",
+    "zh": "贴近地形飞行能提升速度并补充喷射能量。飞得越久，获得的能量越多！"
+  },
+  {
+    "key": "fe_loadscr_gen_02",
+    "zh": "贴地飞行时，飞得越低就越快！"
+  },
+  {
+    "key": "fe_loadscr_gen_03",
+    "zh": "穿过狭窄区域可以获得喷射能量！"
+  },
+  {
+    "key": "fe_loadscr_gen_04",
+    "zh": "试飞每架飞机，找到最适合这条赛道和自己风格的机型！"
+  },
+  {
+    "key": "fe_loadscr_gen_05",
+    "zh": "每架飞机都有四种涂装，试试你喜欢的风格！"
+  },
+  {
+    "key": "fe_loadscr_gen_07",
+    "zh": "某些飞机（如 %PLANE03_NAME% 和 %PLANE06_NAME%）的常规速度较慢，但喷射更强。驾驶这些飞机时，要尽可能积攒喷射能量。"
+  },
+  {
+    "key": "fe_loadscr_gen_08",
+    "zh": "飞机爆炸后只需稍等片刻，就会重生并重返战场。"
+  },
+  {
+    "key": "fe_loadscr_gen_09",
+    "zh": "侧身飞行可以更快转向。"
+  },
+  {
+    "key": "fe_loadscr_powered_01",
+    "zh": "转换道具可以补充喷射能量！"
+  },
+  {
+    "key": "fe_loadscr_powered_02",
+    "zh": "在狭窄的地方布雷，效果最好！"
+  },
+  {
+    "key": "fe_loadscr_powered_03",
+    "zh": "冲击波也能摧毁来袭导弹和附近的空雷。等它们靠近后再释放。"
+  },
+  {
+    "key": "fe_loadscr_powered_04",
+    "zh": "升级后的道具威力更大，转换后也能获得更多喷射能量。"
+  },
+  {
+    "key": "fe_loadscr_powered_05",
+    "zh": "飞机受损时，记得用维修道具恢复到满耐久！"
+  },
+  {
+    "key": "fe_loadscr_powered_06",
+    "zh": "轻按 %BUTTON_X% 可逐枚发射导弹，按住可一次发射全部导弹！"
+  },
+  {
+    "key": "fe_loadscr_powered_07",
+    "zh": "把握好开护盾的时机。护盾持续不久，但可以抵挡所有攻击！"
+  },
+  {
+    "key": "fe_loadscr_powered_08",
+    "zh": "看到附近的敌机拾取冲击波时，可以开启护盾！"
+  },
+  {
+    "key": "fe_loadscr_powered_09",
+    "zh": "发现敌机开启护盾后，等护盾消失再攻击！"
+  },
+  {
+    "key": "fe_loadscr_powered_10",
+    "zh": "根据战况灵活使用武器。开阔区域用导弹，视线无遮挡时用机炮，贴近敌机时用冲击波。"
+  },
+  {
+    "key": "fe_loadscr_powered_11",
+    "zh": "完成特技、击落敌机、抵挡攻击和转换道具，都能补充喷射能量。"
+  },
+  {
+    "key": "fe_loadscr_powered_12",
+    "zh": "敌机会试图击落你。通过机动飞行和使用防御道具来保护自己。"
+  },
+  {
+    "key": "fe_loadscr_powered_13",
+    "zh": "被击落后很快就会重生，可以立刻反击。"
+  },
+  {
+    "key": "fe_loadscr_powered_14",
+    "zh": "道具图标的边框闪烁时，就该使用这个道具了。"
+  },
+  {
+    "key": "fe_loadscr_powered_15",
+    "zh": "再次拾取同种道具，即可将它升到二级。"
+  },
+  {
+    "key": "fe_loadscr_powered_16",
+    "zh": "二级维修道具可以提高耐久上限。"
+  },
+  {
+    "key": "fe_loadscr_race_01",
+    "zh": "沿赛道飞行。偏离赛道后，你会被传回。"
+  },
+  {
+    "key": "fe_loadscr_race_02",
+    "zh": "入弯太快时，记得减速！"
+  },
+  {
+    "key": "fe_loadscr_race_03",
+    "zh": "撞毁后几乎会立即重生，你可以继续比赛。"
+  },
+  {
+    "key": "fe_loadscr_race_04",
+    "zh": "许多赛道都有其他路线，找到最适合你的一条！"
+  },
+  {
+    "key": "fe_loadscr_race_05",
+    "zh": "有些路线更短，也更危险。根据自己的技术决定是否冒险！"
+  },
+  {
+    "key": "fe_loadscr_poweredrace_01",
+    "zh": "如果落后了，就借助道具追赶。击落别人、转换道具或做特技，都能赚取喷射能量！"
+  },
+  {
+    "key": "fe_loadscr_poweredrace_02",
+    "zh": "保持领先需要速度和防御。用护盾和维修保全飞机，用空雷阻挡对手！"
+  },
+  {
+    "key": "fe_loadscr_poweredrace_03",
+    "zh": "转换道具获得的喷射能量取决于名次。名次越靠后，获得的能量越多。"
+  },
+  {
+    "key": "fe_loadscr_tdm_01",
+    "zh": "能支援附近的队友时，护盾和维修图标会闪烁。"
+  },
+  {
+    "key": "fe_loadscr_tdm_02",
+    "zh": "看到队友受损时，在对方附近使用维修，可以帮助队友恢复到满耐久！"
+  },
+  {
+    "key": "fe_loadscr_tdm_03",
+    "zh": "队友受到攻击时，在对方附近使用护盾，可以一起抵挡攻击！"
+  },
+  {
+    "key": "fe_loadscr_tdm_04",
+    "zh": "团队协作至关重要，集火击落敌机！"
+  },
+  {
+    "key": "fe_loadscr_tdm_05",
+    "zh": "在团队死斗中，所有飞机都更耐打，单独击落敌机更加困难。"
+  },
+  {
+    "key": "fe_loadscr_speed_01",
+    "zh": "在极速竞速中找出最快路线，刷新单圈成绩！"
+  },
+  {
+    "key": "fe_loadscr_speed_02",
+    "zh": "叠加速度增益！贴地穿过加速环，并同时喷射，达到最高速度。"
+  },
+  {
+    "key": "fe_loadscr_speed_03",
+    "zh": "穿越加速环时喷射，可以达到音速。"
+  },
+  {
+    "key": "fe_loadscr_speed_04",
+    "zh": "根据飞机和自己的飞行习惯，找到穿越加速环的最佳路线。"
+  },
+  {
+    "key": "err_mess_serverunavailable",
+    "zh": "SkyDrift 服务器暂不可用，请稍后再试。"
+  },
+  {
+    "key": "err_mess_invitefail",
+    "zh": "SkyDrift 服务器暂不可用，请稍后再试。"
+  },
+  {
+    "key": "err_mess_game_no_longer_available",
+    "zh": "比赛已不可用。"
+  },
+  {
+    "key": "mess_arenaleft_kill",
+    "zh": "你因离开竞技场而被击落。"
+  },
+  {
+    "key": "mess_youwerekilled",
+    "zh": "你被击落了。"
+  },
+  {
+    "key": "countdown_from3",
+    "zh": "错误：文本为空！"
+  },
+  {
+    "key": "fe_track_sett_weather_aurora",
+    "zh": "极光"
+  },
+  {
+    "key": "fe_track_sett_weather_dusk",
+    "zh": "黄昏"
+  },
+  {
+    "key": "fe_track_sett_weather_afterstorm",
+    "zh": "雨过天晴"
+  },
+  {
+    "key": "fe_track_sett_weather_mist",
+    "zh": "薄雾"
+  },
+  {
+    "key": "fe_track_sett_weather_night",
+    "zh": "夜晚"
+  },
+  {
+    "key": "fe_vote",
+    "zh": "投票"
+  },
+  {
+    "key": "fe_abstain",
+    "zh": "弃权"
+  },
+  {
+    "key": "tut_scrn_slowdown",
+    "zh": "用 %BUTTON_LT% 减速"
+  },
+  {
+    "key": "tut_scrn_accelerate",
+    "zh": "用 %BUTTON_RT% 加速"
+  },
+  {
+    "key": "tut_scrn_control",
+    "zh": "用 %LEFT_STICK% 操控飞机"
+  },
+  {
+    "key": "tut_scrn_knifepos",
+    "zh": "向左或向右拨动 %RIGHT_STICK% 来侧身飞行！"
+  },
+  {
+    "key": "tut_scrn_knifepos_reason",
+    "zh": "这样可以更快转向，也更容易穿过狭窄区域！"
+  },
+  {
+    "key": "tut_scrn_boost",
+    "zh": "每架飞机都可以短时间喷射加速"
+  },
+  {
+    "key": "tut_scrn_boostbar",
+    "zh": "这条能量条显示剩余的喷射能量。"
+  },
+  {
+    "key": "tut_scrn_poweruppick",
+    "zh": "飞过道具图标即可拾取。"
+  },
+  {
+    "key": "tut_scrn_powerupupgrade",
+    "zh": "每种道具都可以升到二级。"
+  },
+  {
+    "key": "tut_scrn_poweruplevel2",
+    "zh": "二级道具的图标如图所示。"
+  },
+  {
+    "key": "nelegyenures_1",
+    "zh": "名次"
+  },
+  {
+    "key": "nelegyenures_2",
+    "zh": "圈数"
+  },
+  {
+    "key": "tut_scrn_killog",
+    "zh": "击落记录"
+  },
+  {
+    "key": "tut_scrn_minimap",
+    "zh": "小地图与速度表"
+  },
+  {
+    "key": "tut_scrn_powerupicons",
+    "zh": "道具图标"
+  },
+  {
+    "key": "tut_scrn_playerlist",
+    "zh": "玩家列表"
+  },
+  {
+    "key": "nelegyenures_3",
+    "zh": "特技图标"
+  },
+  {
+    "key": "nelegyenures_4",
+    "zh": "喷射加速"
+  },
+  {
+    "key": "tut_scrn_basics",
+    "zh": "以下是你需要了解的基本操作……"
+  },
+  {
+    "key": "fe_session",
+    "zh": "比赛"
+  },
+  {
+    "key": "fe_summary",
+    "zh": "摘要"
+  },
+  {
+    "key": "fe_unlocks",
+    "zh": "解锁内容"
+  },
+  {
+    "key": "fe_vote_inprogress",
+    "zh": "投票进行中"
+  },
+  {
+    "key": "fe_playwith_friends",
+    "zh": "与好友游玩"
+  },
+  {
+    "key": "fe_timelimit",
+    "zh": "时间限制"
+  },
+  {
+    "key": "ig_ready",
+    "zh": "各就位"
+  },
+  {
+    "key": "ig_steady",
+    "zh": "预备"
+  },
+  {
+    "key": "ig_start",
+    "zh": "开始"
+  },
+  {
+    "key": "ig_go01",
+    "zh": "飞！"
+  },
+  {
+    "key": "eval_noawards",
+    "zh": "无奖励"
+  },
+  {
+    "key": "eval_nounlocks",
+    "zh": "无新解锁内容"
+  },
+  {
+    "key": "eval_most_powerups_used",
+    "zh": "使用道具最多"
+  },
+  {
+    "key": "eval_most_powerups_converted",
+    "zh": "转换道具最多"
+  },
+  {
+    "key": "eval_most_boost_used",
+    "zh": "喷射使用最多"
+  },
+  {
+    "key": "eval_most_kills",
+    "zh": "击落最多"
+  },
+  {
+    "key": "eval_highest_avg_speed",
+    "zh": "平均速度最高"
+  },
+  {
+    "key": "eval_highest_kdratio",
+    "zh": "击落 / 被击落比最高"
+  },
+  {
+    "key": "eval_most_damage_dealt",
+    "zh": "伤害最高"
+  },
+  {
+    "key": "eval_most_killassists",
+    "zh": "助攻最多"
+  },
+  {
+    "key": "eval_most_defsupport",
+    "zh": "防御支援最多"
+  },
+  {
+    "key": "ig_eval_playernotfinished",
+    "zh": "未完赛"
+  },
+  {
+    "key": "loc_character_table",
+    "zh": "!\"#&'()*+,-./0123456789:;<=>?ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz ¡£ª®°º¿ÀÁÂÄÆÇÈÉÊËÌÍÎÏÑÒÓÔÖÙÚÛÜßàáâäæçèéêëìíîïñòóôöùúûüÿłŐőŒœŰűŸ–’“”„…₣₤₧€™ $@[]\\^`{}~|´̀̊«»¤§¥×÷¢¦µãåõøýÃÅÕØÝ©、。一七万三上下不与专且世丢两严丧个中为主丽举久义之乎乐九也习买乱了事二于云互五井些交产亮人仅仇介仍从他以们仰件任份伊伍伏休众会伟传伤似伽但位低住体何余作你佳使供侧便保修俯倒候借倦值倾偏做停储像僚充先光克免入全八公六共关兵其具典兼内再冒写军冠冰冲决况准减几出击刀刃分切列则刚创利别到制刷刹刺刻剃前剑剩副力办功加务动助励劲劳势勇勿包化北区医十升午半协单占卡危即厂厅压厚原厥去参叉及友双反发取受变叠古另只可台史右号各合吉同名后向吗否吧启呀告员周味命和咨品商善喜喷器四回因团困围固图圆圈在地场均坏坐块坚坝坟坠坡型域基境墙增壁士壮声处备复外多夜大天太央失头夺奇奖套好如始姿威子字存学它守安完宏官定实客室害家容宿寒对导封射将小少尖尚尝尤就尽尾局层居屏展属山屿岁岛岩岸峡峻崩川巡工左巧巨差己已市布师带席帮常幅幕干平并广序应店废度座延建开异弃式引张弯弱弹强归当录彗形彩影役彼往径待很得御德徽心必快态怎急性总恢恭息悉情惊惕惠惩惯想意感慑慢戏成我或战房所手才打执扩扫找承技把抓投抖抗抢护抬抵抽拓拖拥拨择括拱拾持按挑挛挡挥振损换据授掉排掠接控推掩措提握援搐搜携摇摘摧撑撞擅操擎擦攒支收改攻放政故效敌敏教敢数整文斗料断斯新方施旁旅旋无日旦时明昏易星是显晕晚普景晰晴暂暴曲更替最月有服朗未末本术机杀权杆束条来杯杰极构林枚果枪架柄某查柱标样核根格框案桌梭检棒棘榜模横次欢款止正此武死段毁母每比毛毫民气水永求汇汤汰沉沙没河油沿法波泻洛洞洲活流测浪海涂消淘深混清游湖源滋滑滚满滩漂演漠潟潮激火灭灰灵炬炮炸点炼炽烁烈烟烧热然熔熟燃爆爵片版牌牙物特状狂独狭狱猎猛猝率王玩环现珠班球理生用甩由甲电男画界留疲症痉痛痫瘾癫登白的盆益监盖盘目直相盾看真眼着瞄知短石破硬确碍碎碰礁示礼社神票禁离禽私种秒积称移程稍稳空穿突窄立站竞章符第等筑筛简算管箭米类粉精系索紧累红级纪纵纹线练组细终绍经绑结绕给络统继绩绪续维绿缀缔编缩网罚置美翼老者而耐耗耸联聚肩胜能脆脑脚腿自至致航般船色艳艺节若英范荐荣药获菜营落蓝薄藏虽蚱蜢行街衡衣补表被袭裁装西要覆见观规视觉角解言誉警计认让训议记许设访证识诊试询该详语误说请读课谁调谢谷败账质购贴费资赚赛赢赶起超越趣足跌跑距跟路跳身躲车转轮软轴轻载较辑输辨边达迁迅过迎运近返还这进远连迟迫述迷迹追退送适选逐途通速造遇道遗遭遮避邀部都配酷采释里重野量金钟钻铁铜铝银锁锋错锤键长门闪闭问闲间阔队防阴阶阻附降限除险随障隧难集雨雪零雷雾需震霸静靠面靶音页项须顾预领题额风飞首马驶驾验骑骨高鱼鲜鸟鸣黄黎黑默鼠！％（），：？"
+  },
+  {
+    "key": "err_mess_ranked_onsameip",
+    "zh": "暂时无法开始比赛。"
+  },
+  {
+    "key": "fe_eventsneeded_fornextstage",
+    "zh": "进入下一阶段还需完成的赛事："
+  },
+  {
+    "key": "fe_nextlevel",
+    "zh": "下一级"
+  },
+  {
+    "key": "medal_27_cond_post",
+    "zh": "已在团队死斗中用一次护盾或维修同时支援 %TEAMWORK_SIMULT_ASSISTEDPLAYERSNR% 名玩家。"
+  },
+  {
+    "key": "medal_28_cond_post",
+    "zh": "已赢得 %GLADIATIOR_MATCHWINSNR% 场多人竞技场比赛。"
+  },
+  {
+    "key": "medal_29_cond_post",
+    "zh": "已在一场竞技场比赛中获得第一，且击落数超过 %KOTH_KILLNR%。"
+  },
+  {
+    "key": "fe_lockedplane_buydlc",
+    "zh": "下载飞机扩展包即可解锁这架飞机。"
+  },
+  {
+    "key": "incompatibleversion",
+    "zh": "版本不兼容"
+  },
+  {
+    "key": "rejectedbyaddressfilter",
+    "zh": "暂时无法加入比赛，请稍后再试。"
+  },
+  {
+    "key": "pingtimeout",
+    "zh": "暂时无法加入比赛，请稍后再试。"
+  },
+  {
+    "key": "badprotocol",
+    "zh": "暂时无法加入比赛，请稍后再试。"
+  },
+  {
+    "key": "timedout",
+    "zh": "暂时无法加入比赛，请稍后再试。"
+  },
+  {
+    "key": "badauthentication",
+    "zh": "暂时无法加入比赛，请稍后再试。"
+  },
+  {
+    "key": "accountbanned",
+    "zh": "账号已封禁"
+  },
+  {
+    "key": "server_shutdown",
+    "zh": "比赛已不可用。"
+  },
+  {
+    "key": "server_kicked",
+    "zh": "你已被移出比赛。"
+  },
+  {
+    "key": "server_unavailable",
+    "zh": "SkyDrift 服务器暂不可用，请稍后再试。"
+  },
+  {
+    "key": "server_toomanyclients",
+    "zh": "大厅已满，无法加入。"
+  },
+  {
+    "key": "server_eventinprogress",
+    "zh": "比赛正在进行，无法连接。"
+  },
+  {
+    "key": "ndr_pleasewait",
+    "zh": "请稍候……"
+  },
+  {
+    "key": "ig_mess_yourteamwon",
+    "zh": "你的队伍获胜！"
+  },
+  {
+    "key": "ig_mess_yourteamlost",
+    "zh": "你的队伍落败！"
+  },
+  {
+    "key": "ig_mess_draw",
+    "zh": "平局！"
+  },
+  {
+    "key": "not_inactivekick",
+    "zh": "因长时间未操作，你已返回多人游戏菜单。"
+  },
+  {
+    "key": "fe_skydrifttrophies",
+    "zh": "SkyDrift 奖杯"
+  },
+  {
+    "key": "err_mess_leaderboard_read",
+    "zh": "无法读取排行榜。请检查网络连接，稍后再试。"
+  },
+  {
+    "key": "fe_sett_gfx_shadow",
+    "zh": "阴影"
+  },
+  {
+    "key": "fe_sett_gfx_texture",
+    "zh": "纹理质量"
+  },
+  {
+    "key": "fe_sett_gfx_effects",
+    "zh": "特效"
+  },
+  {
+    "key": "fe_sett_low",
+    "zh": "低"
+  },
+  {
+    "key": "fe_sett_medium",
+    "zh": "中"
+  },
+  {
+    "key": "fe_sett_high",
+    "zh": "高"
+  },
+  {
+    "key": "fe_sett_veryhigh",
+    "zh": "极高"
+  },
+  {
+    "key": "fe_helpop_videosettings",
+    "zh": "画面设置"
+  },
+  {
+    "key": "not_notenough_players",
+    "zh": "其他玩家已全部离开，即将返回多人游戏菜单。"
+  },
+  {
+    "key": "fe_refresh",
+    "zh": "刷新"
+  },
+  {
+    "key": "fe_multi_inv_01",
+    "zh": "邀请好友"
+  },
+  {
+    "key": "fe_sett_resolutionconfirm",
+    "zh": "要保留这些设置吗？"
+  },
+  {
+    "key": "ig_avoided",
+    "zh": "已躲避"
+  },
+  {
+    "key": "fe_scrollupanddown",
+    "zh": "向上 / 向下滚动"
+  },
+  {
+    "key": "upsell_desert",
+    "zh": "沙漠"
+  },
+  {
+    "key": "upsell_tropical",
+    "zh": "热带"
+  },
+  {
+    "key": "upsell_glaciers",
+    "zh": "冰川"
+  },
+  {
+    "key": "upsell_buyfullversion",
+    "zh": "立即购买完整版！"
+  },
+  {
+    "key": "upsell_buythe",
+    "zh": "购买"
+  },
+  {
+    "key": "upsell_fullversion",
+    "zh": "完整版"
+  },
+  {
+    "key": "upsell_now",
+    "zh": "立即！"
+  },
+  {
+    "key": "tut_scrn_knife_needed",
+    "zh": "有些弯道必须侧身飞行才能转过去。"
+  },
+  {
+    "key": "tut_scrn_knife_smash",
+    "zh": "侧身飞行能大幅缩小转弯半径。在急弯中不用这个技巧就可能撞墙！"
+  },
+  {
+    "key": "fe_alternate",
+    "zh": "备用"
+  },
+  {
+    "key": "tut_mess_15",
+    "zh": "按 %BUTTON_A% 进行喷射加速。"
+  },
+  {
+    "key": "tut_mess_12",
+    "zh": "右下角显示剩余的喷射能量。"
+  },
+  {
+    "key": "fe_trial_upsell_planes",
+    "zh": "种不同的飞机"
+  },
+  {
+    "key": "fe_trial_upsell_gamemodes",
+    "zh": "种额外的游戏模式"
+  },
+  {
+    "key": "ig_eval_bestlap",
+    "zh": "最佳单圈"
+  },
+  {
+    "key": "not_mess_eventrestart",
+    "zh": "确定要重新开始赛事吗？"
+  },
+  {
+    "key": "fe_menp_extras",
+    "zh": "游戏奖励"
+  },
+  {
+    "key": "fe_leftshift",
+    "zh": "左 Shift"
+  },
+  {
+    "key": "fe_rightshift",
+    "zh": "右 Shift"
+  },
+  {
+    "key": "fe_leftcontrol",
+    "zh": "左 Ctrl"
+  },
+  {
+    "key": "fe_rightcontrol",
+    "zh": "右 Ctrl"
+  },
+  {
+    "key": "fe_leftalt",
+    "zh": "左 Alt"
+  },
+  {
+    "key": "fe_rightalt",
+    "zh": "右 Alt"
+  },
+  {
+    "key": "fe_tab",
+    "zh": "Tab 键"
+  },
+  {
+    "key": "fe_capslock",
+    "zh": "大写锁定"
+  },
+  {
+    "key": "fe_backspace",
+    "zh": "退格"
+  },
+  {
+    "key": "fe_insert",
+    "zh": "Insert 键"
+  },
+  {
+    "key": "fe_home",
+    "zh": "Home 键"
+  },
+  {
+    "key": "fe_delete",
+    "zh": "Delete 键"
+  },
+  {
+    "key": "fe_end",
+    "zh": "End 键"
+  },
+  {
+    "key": "fe_pageup",
+    "zh": "上一页"
+  },
+  {
+    "key": "fe_pagedown",
+    "zh": "下一页"
+  },
+  {
+    "key": "fe_numpad",
+    "zh": "数字键盘 %NUMBER%"
+  },
+  {
+    "key": "fe_arrows_up",
+    "zh": "上"
+  },
+  {
+    "key": "fe_arrows_down",
+    "zh": "下"
+  },
+  {
+    "key": "fe_arrows_left",
+    "zh": "左"
+  },
+  {
+    "key": "fe_arrows_right",
+    "zh": "右"
+  },
+  {
+    "key": "fe_change_key_binding",
+    "zh": "更改按键绑定"
+  },
+  {
+    "key": "fe_reset_to_defaults",
+    "zh": "恢复默认"
+  },
+  {
+    "key": "fe_default_simple",
+    "zh": "默认"
+  },
+  {
+    "key": "fe_lobby_ready",
+    "zh": "已准备"
+  },
+  {
+    "key": "fe_lobby_notready",
+    "zh": "未准备"
+  },
+  {
+    "key": "fe_contr_upsidedown",
+    "zh": "倒飞"
+  },
+  {
+    "key": "fe_contr_pitch_up",
+    "zh": "抬头"
+  },
+  {
+    "key": "fe_contr_pitch_down",
+    "zh": "低头"
+  },
+  {
+    "key": "fe_contr_turn_left",
+    "zh": "左转"
+  },
+  {
+    "key": "fe_contr_turn_right",
+    "zh": "右转"
+  },
+  {
+    "key": "ig_eval_totalscore",
+    "zh": "总分"
+  },
+  {
+    "key": "fe_contr_keyboardsettings",
+    "zh": "键盘设置"
+  },
+  {
+    "key": "fe_bronzelevel",
+    "zh": "铜级："
+  },
+  {
+    "key": "fe_silverlevel",
+    "zh": "银级："
+  },
+  {
+    "key": "fe_goldlevel",
+    "zh": "金级："
+  },
+  {
+    "key": "fe_invitationmessage",
+    "zh": "SkyDrift 游戏邀请"
+  },
+  {
+    "key": "fe_invitationmessage_content",
+    "zh": "一起来玩 SkyDrift 吧！"
+  },
+  {
+    "key": "ig_eval_finalpostext_1",
+    "zh": "第 1 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_2",
+    "zh": "第 2 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_3",
+    "zh": "第 3 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_4",
+    "zh": "第 4 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_5",
+    "zh": "第 5 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_6",
+    "zh": "第 6 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_7",
+    "zh": "第 7 名"
+  },
+  {
+    "key": "ig_eval_finalpostext_8",
+    "zh": "第 8 名"
+  },
+  {
+    "key": "fe_leavelobby",
+    "zh": "离开大厅"
+  },
+  {
+    "key": "err_mess_leaderboard_read_general",
+    "zh": "无法读取排行榜，请稍后再试。"
+  },
+  {
+    "key": "medal_09_cond",
+    "zh": "用护盾抵挡 %SHIELDSTOMAX_MISSILENR% 枚来袭导弹。"
+  },
+  {
+    "key": "medal_09_cond_post",
+    "zh": "已用护盾抵挡 %SHIELDSTOMAX_MISSILENR% 枚来袭导弹。"
+  },
+  {
+    "key": "medal_23_cond_post",
+    "zh": "已在单场赛事中侧身飞行超过 %SHARPESTKNIFE_PERCENT%％ 的时间。"
+  },
+  {
+    "key": "medal_23_cond",
+    "zh": "在单场赛事中侧身飞行超过 %SHARPESTKNIFE_PERCENT%％ 的时间。"
+  },
+  {
+    "key": "medal_20_cond",
+    "zh": "完成一场多人赛事，并取得最多的击落数。"
+  },
+  {
+    "key": "medal_20_cond_post",
+    "zh": "已完成一场多人赛事，并取得最多的击落数。"
+  },
+  {
+    "key": "medal_24_cond",
+    "zh": "赢得一场多人竞速，且比第二名至少快 %CATCHME_LEADSECONDS% 秒。"
+  },
+  {
+    "key": "medal_24_cond_post",
+    "zh": "已赢得一场多人竞速，且比第二名至少快 %CATCHME_LEADSECONDS% 秒。"
+  },
+  {
+    "key": "medal_19_cond",
+    "zh": "完成一场多人竞速，并创下最快单圈。"
+  },
+  {
+    "key": "medal_19_cond_post",
+    "zh": "已完成一场多人竞速，并创下最快单圈。"
+  },
+  {
+    "key": "ig_death_killedby",
+    "zh": "击落了你："
+  },
+  {
+    "key": "ig_death_youkilled",
+    "zh": "你击落了："
+  },
+  {
+    "key": "fe_leaderboard_totalkills",
+    "zh": "总击落数"
+  },
+  {
+    "key": "fe_leaderboard_bestscore",
+    "zh": "最高分"
+  },
+  {
+    "key": "fe_leaderboard_besttime",
+    "zh": "最佳用时"
+  },
+  {
+    "key": "fe_stageunlockreq_plural",
+    "zh": "再完成 %NEEDED_EVENTSNR% 场赛事即可解锁下一阶段。"
+  },
+  {
+    "key": "fe_stageunlockreq",
+    "zh": "再完成 1 场赛事即可解锁下一阶段。"
+  },
+  {
+    "key": "fe_nextstageunlocked",
+    "zh": "已解锁下一阶段！"
+  },
+  {
+    "key": "fe_laps_simple",
+    "zh": "圈数"
+  },
+  {
+    "key": "ig_crashed",
+    "zh": "已撞毁"
+  },
+  {
+    "key": "fe_loadscr_gen_10",
+    "zh": "在“游戏奖励”画面中可以查看徽章和奖牌。"
+  },
+  {
+    "key": "fe_loadscr_gen_22",
+    "zh": "在线比赛中击败的玩家越多，获得的赛事奖励越高。"
+  },
+  {
+    "key": "ig_eval_eventcompleted",
+    "zh": "赛事已完成"
+  },
+  {
+    "key": "fe_loadscr_gen_21",
+    "zh": "同时将 %LEFT_STICK% 和 %RIGHT_STICK% 拨向同一方向，可以更快转向。"
+  },
+  {
+    "key": "fe_loadscr_gen_23",
+    "zh": "同时将 %LEFT_STICK% 和 %RIGHT_STICK% 拨向同一方向，可以更快转向。"
+  },
+  {
+    "key": "plane_name_pursuit_ra",
+    "zh": "完成第 1 阶段的 1 场赛事。"
+  },
+  {
+    "key": "plane_name_pursuit_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_pursuit_ro",
+    "zh": "完成第 1 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_cormoran_ra",
+    "zh": "完成第 2 阶段的 2 场赛事。"
+  },
+  {
+    "key": "plane_name_cormoran_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_cormoran_ro",
+    "zh": "完成第 3 阶段的 3 场赛事。"
+  },
+  {
+    "key": "plane_name_warrior_cl",
+    "zh": "解锁第 2 阶段。"
+  },
+  {
+    "key": "plane_name_warrior_ra",
+    "zh": "完成第 2 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_warrior_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_warrior_ro",
+    "zh": "完成第 3 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_speedster_cl",
+    "zh": "解锁第 3 阶段。"
+  },
+  {
+    "key": "plane_name_speedster_ra",
+    "zh": "完成第 4 阶段的 3 场赛事。"
+  },
+  {
+    "key": "plane_name_speedster_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_speedster_ro",
+    "zh": "完成第 5 阶段的 3 场赛事。"
+  },
+  {
+    "key": "plane_name_orca_cl",
+    "zh": "解锁第 4 阶段。"
+  },
+  {
+    "key": "plane_name_orca_ra",
+    "zh": "完成第 4 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_orca_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_orca_ro",
+    "zh": "完成第 5 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_condor_cl",
+    "zh": "解锁第 6 阶段。"
+  },
+  {
+    "key": "plane_name_condor_ra",
+    "zh": "完成第 6 阶段的 3 场赛事。"
+  },
+  {
+    "key": "plane_name_condor_mi",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_condor_ro",
+    "zh": "完成第 6 阶段的全部赛事。"
+  },
+  {
+    "key": "plane_name_stallion_cl",
+    "zh": "解锁第 7 阶段。"
+  },
+  {
+    "key": "plane_name_stallion_ra",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_stallion_mi",
+    "zh": "驾驶这架飞机赢得 5 场在线赛事。"
+  },
+  {
+    "key": "plane_name_stallion_ro",
+    "zh": "驾驶这架飞机赢得 10 场在线赛事。"
+  },
+  {
+    "key": "plane_name_drifter_cl",
+    "zh": "驾驶任意飞机参加 20 场在线比赛。"
+  },
+  {
+    "key": "plane_name_drifter_ra",
+    "zh": "驾驶这架飞机赢得 1 场在线赛事。"
+  },
+  {
+    "key": "plane_name_drifter_mi",
+    "zh": "驾驶这架飞机赢得 5 场在线赛事。"
+  },
+  {
+    "key": "plane_name_drifter_ro",
+    "zh": "驾驶这架飞机赢得 10 场在线赛事。"
+  },
+  {
+    "key": "tut_scrn_twosticks",
+    "zh": "试着同时将左右摇杆拨向同一方向，让转弯更急。"
+  },
+  {
+    "key": "fe_tut_hudtitle",
+    "zh": "抬头显示"
+  },
+  {
+    "key": "fe_tut_puptitle",
+    "zh": "道具"
+  },
+  {
+    "key": "tut_mess_knife_dualstick",
+    "zh": "同时将 %LEFT_STICK% 和 %RIGHT_STICK% 拨向同一方向，可以更快转向。现在试试！"
+  },
+  {
+    "key": "tut_mess_knife_sharpturns",
+    "zh": "用这个技巧通过急弯。"
+  },
+  {
+    "key": "ig_hud_spectating",
+    "zh": "正在观战 %SPECTATEDPLAYERNAME%"
+  },
+  {
+    "key": "ig_hud_spectating_playerchange",
+    "zh": "使用方向键切换观战玩家。"
+  },
+  {
+    "key": "ig_changeplayer",
+    "zh": "切换玩家"
+  },
+  {
+    "key": "ig_changecamera",
+    "zh": "切换视角"
+  },
+  {
+    "key": "fe_bestexperience_tip_01",
+    "zh": "推荐使用 Windows 版 Xbox 360 手柄，以获得更好的游戏体验。"
+  },
+  {
+    "key": "fe_bestexperience_tip_02",
+    "zh": "推荐使用 Windows 版 Xbox 360 手柄或飞行摇杆，以获得更好的游戏体验。"
+  },
+  {
+    "key": "fe_xbox_controller_windows",
+    "zh": "Xbox 360 手柄"
+  },
+  {
+    "key": "fe_totalsimple",
+    "zh": "总计"
+  },
+  {
+    "key": "fe_totaltime",
+    "zh": "总用时"
+  },
+  {
+    "key": "fe_bestsimple",
+    "zh": "最佳"
+  },
+  {
+    "key": "fe_bestscore",
+    "zh": "最高分"
+  },
+  {
+    "key": "fe_nomoreplayers_lobbyopen",
+    "zh": "其他玩家已全部离开，正在打开大厅……"
+  },
+  {
+    "key": "fe_numlock",
+    "zh": "数字锁定"
+  },
+  {
+    "key": "fe_viewscreensintuto",
+    "zh": "可以在教程开头再次查看这些画面。"
+  },
+  {
+    "key": "fe_toggleready",
+    "zh": "切换准备状态"
+  },
+  {
+    "key": "fe_timersimple",
+    "zh": "计时器"
+  },
+  {
+    "key": "fe_drawsimple",
+    "zh": "平局"
+  },
+  {
+    "key": "fe_privatecustommatch_tohost",
+    "zh": "这是私人自定义比赛。你是主机，按下“准备”后比赛就会开始。"
+  },
+  {
+    "key": "fe_graphdesc",
+    "zh": "试图飞离赛道时，会显示赛道边界，并把你送回赛道！"
+  },
+  {
+    "key": "fe_signinforonline_leaderboard",
+    "zh": "需要连接互联网才能上传排行榜成绩。"
+  },
+  {
+    "key": "fe_custommatch_noleaderboard",
+    "zh": "此模式的成绩不会上传至排行榜。"
+  },
+  {
+    "key": "fe_matchoptions",
+    "zh": "比赛选项"
+  },
+  {
+    "key": "fe_howto_stunts_overtake_desc",
+    "zh": "紧贴对手从旁边超越。"
+  },
+  {
+    "key": "fe_minedisable_desc",
+    "zh": "可以用机炮、导弹或冲击波摧毁空雷。机炮和导弹无法锁定空雷，需要手动瞄准。"
+  },
+  {
+    "key": "fe_nameplate",
+    "zh": "名牌"
+  },
+  {
+    "key": "fe_crosshair_shieldicon",
+    "zh": "瞄准标记上出现护盾图标时，表示目标已开启护盾。等护盾消失后再攻击。"
+  },
+  {
+    "key": "fe_nameplate_playerdamaged",
+    "zh": "玩家名牌上出现这个图标，表示对方已受损。"
+  },
+  {
+    "key": "fe_nameplate_teammatedamaged",
+    "zh": "队友名牌上出现这个图标，表示对方已受损，需要支援。"
+  },
+  {
+    "key": "fe_go_online_maggot",
+    "zh": "还可以在线和世界各地的玩家较量！"
+  },
+  {
+    "key": "ig_turnback",
+    "zh": "掉头"
+  },
+  {
+    "key": "fe_helpandoptions_powerupflash",
+    "zh": "道具图标的边框闪烁时，就该使用这个道具了。"
+  },
+  {
+    "key": "fe_votefinished",
+    "zh": "投票结束"
+  },
+  {
+    "key": "fe_newrecord",
+    "zh": "新纪录"
+  },
+  {
+    "key": "fe_upselltext_01",
+    "zh": "两种全新刺激模式"
+  },
+  {
+    "key": "fe_upselltext_02",
+    "zh": "一轮轮撑下去看似容易，但日落时只会有一名赢家！"
+  },
+  {
+    "key": "fe_upselltext_03",
+    "zh": "收起所有武器，全速喷射，第一个冲过终点！"
+  },
+  {
+    "key": "fe_upselltext_04",
+    "zh": "超不过去，就把对手打下来！"
+  },
+  {
+    "key": "fe_upselltext_05",
+    "zh": "飞越世界各地的壮观景色"
+  },
+  {
+    "key": "fe_upselltext_06",
+    "zh": "沙漠峡谷"
+  },
+  {
+    "key": "fe_upselltext_07",
+    "zh": "沙漠深处的宏伟岩柱和壮美景观。"
+  },
+  {
+    "key": "fe_upselltext_08",
+    "zh": "热带岛屿"
+  },
+  {
+    "key": "fe_upselltext_09",
+    "zh": "白色沙滩与火山熔岩河在同一座岛上相遇。"
+  },
+  {
+    "key": "fe_upselltext_10",
+    "zh": "北极冰川"
+  },
+  {
+    "key": "fe_upselltext_11",
+    "zh": "高山耸立，激流纵横，冰川点缀其间。"
+  },
+  {
+    "key": "ig_repairedplayer",
+    "zh": "你维修了 %PLAYERNAME% 的飞机！"
+  },
+  {
+    "key": "ig_protectedplayer",
+    "zh": "你保护了 %PLAYERNAME%！"
+  },
+  {
+    "key": "ig_protectedby",
+    "zh": "%PLAYERNAME% 保护了你！"
+  },
+  {
+    "key": "ig_repairedby",
+    "zh": "%PLAYERNAME% 维修了你的飞机！"
+  },
+  {
+    "key": "fe_unlocked",
+    "zh": "已解锁"
+  },
+  {
+    "key": "ig_respawn",
+    "zh": "重生"
+  },
+  {
+    "key": "not_notenough_opponents",
+    "zh": "其他对手已全部离开，即将返回多人游戏菜单。"
+  },
+  {
+    "key": "scorelimit_approach_winning_team",
+    "zh": "你的队伍即将达到得分上限。继续保持！"
+  },
+  {
+    "key": "scorelimit_approach_losing_team",
+    "zh": "对方即将达到得分上限。快追上去！"
+  },
+  {
+    "key": "timelimit_approach_winning_team",
+    "zh": "比赛即将结束。继续保持！"
+  },
+  {
+    "key": "timelimit_approach_losing_team",
+    "zh": "比赛即将结束。快追上对方队伍！"
+  },
+  {
+    "key": "scorelimit_approach_winning",
+    "zh": "你即将达到得分上限。继续保持！"
+  },
+  {
+    "key": "scorelimit_approach_losing",
+    "zh": "有对手即将达到得分上限。快追上去！"
+  },
+  {
+    "key": "timelimit_approach_losing",
+    "zh": "比赛即将结束。快追上去！"
+  },
+  {
+    "key": "fe_requestswap",
+    "zh": "交换"
+  },
+  {
+    "key": "fe_swapsimple",
+    "zh": "交换"
+  },
+  {
+    "key": "fe_changeteam",
+    "zh": "换队"
+  },
+  {
+    "key": "fe_changeteamrequest",
+    "zh": "换队请求"
+  },
+  {
+    "key": "fe_difficultysimple",
+    "zh": "难度"
+  },
+  {
+    "key": "fe_difficulty_normal",
+    "zh": "普通"
+  },
+  {
+    "key": "fe_changedifficulty",
+    "zh": "更改难度"
+  },
+  {
+    "key": "not_lowerdifficulty_question",
+    "zh": "要降低难度吗？"
+  },
+  {
+    "key": "content_unavailable",
+    "zh": "此比赛使用了你尚无权访问的内容，无法加入。"
+  },
+  {
+    "key": "err_mess_needdlc_01",
+    "zh": "此比赛使用了你尚无权访问的内容，无法加入。"
+  },
+  {
+    "key": "achievement_1_cond_pre",
+    "zh": "解锁第 2 阶段。"
+  },
+  {
+    "key": "achievement_1_cond_post",
+    "zh": "已解锁第 2 阶段。"
+  },
+  {
+    "key": "ig_respawn_penalty",
+    "zh": "重生惩罚 +5 秒"
+  },
+  {
+    "key": "ig_extra_respawntime",
+    "zh": "额外重生时间 +5 秒"
+  },
+  {
+    "key": "ig_timelimit_reached",
+    "zh": "已达到时间上限"
+  },
+  {
+    "key": "ig_balance_respawn",
+    "zh": "平衡调整：重生 +5 秒"
+  },
+  {
+    "key": "ig_hurryup_respawn",
+    "zh": "抓紧时间！重生 -5 秒"
+  },
+  {
+    "key": "medal_22_cond",
+    "zh": "连续穿过 %RINGWORLD_RINGCHAINNR% 个加速环。"
+  },
+  {
+    "key": "medal_22_cond_post",
+    "zh": "已连续穿过 %RINGWORLD_RINGCHAINNR% 个加速环。"
+  },
+  {
+    "key": "fe_upselltext_12",
+    "zh": "8 架高性能竞速飞机"
+  },
+  {
+    "key": "fe_upselltext_13",
+    "zh": "超过 30 款可解锁涂装，从迷彩到鲜艳的赛车风格，应有尽有！"
+  },
+  {
+    "key": "err_mess_signin_forachievements",
+    "zh": "需要登录 Steam 才能执行此操作。"
+  },
+  {
+    "key": "err_mess_notonline",
+    "zh": "需要登录 Steam 才能执行此操作。"
+  },
+  {
+    "key": "generalplayername",
+    "zh": "玩家"
+  },
+  {
+    "key": "err_mess_internalerror",
+    "zh": "程序内部错误。"
+  },
+  {
+    "key": "err_mess_corruptdlc",
+    "zh": "已安装的可下载内容已损坏。请重新安装全部可下载内容。"
+  },
+  {
+    "key": "err_mess_storagedevice_error",
+    "zh": "无法写入存储设备，或设备空间已满。请检查或重新连接设备。如果继续而不保存，可能会丢失数据。"
+  },
+  {
+    "key": "not_retry",
+    "zh": "重试"
+  },
+  {
+    "key": "err_mess_storagedevice_removed_02",
+    "zh": "当前玩家关联的存储设备已移除。如果继续而不保存，可能会丢失数据。"
+  },
+  {
+    "key": "ig_dlc1_unlocked_startertext",
+    "zh": "感谢购买极限战机扩展包！所有模式都可以使用新增的 3 架飞机和 12 款涂装。"
+  },
+  {
+    "key": "err_mess_storagedevice_full",
+    "zh": "存储设备空间不足，无法保存进度。请释放空间后再保存。如果继续而不保存，可能会丢失数据。"
+  },
+  {
+    "key": "err_mess_storagedevice_write_error",
+    "zh": "无法写入存储设备。请检查设备。如果继续而不保存，可能会丢失数据。"
+  },
+  {
+    "key": "ig_dlc1_unlocked_startertext_notfull",
+    "zh": "感谢购买极限战机扩展包！需要购买完整版游戏才能使用此内容。"
+  },
+  {
+    "key": "ig_eval_campaigncompleted",
+    "zh": "战役已完成"
+  },
+  {
+    "key": "fe_logoscreen_legalline",
+    "zh": "PhysX 技术由 NVIDIA Corporation 授权提供。版权所有 © 2002-2011 NVIDIA Corporation。保留所有权利。\nFMOD 声音系统版权所有 © 1994-2010 Firelight Technologies Pty, Ltd.。\n使用 Scaleform GFx。版权所有 © 2010 Scaleform Corporation。保留所有权利。\n本软件部分内容版权所有 © 2010 The FreeType Project（www.freetype.org）。保留所有权利。\n本软件部分内容版权所有 © 1994–2010 Lua.org、PUC-Rio。\n本软件部分内容版权所有 © 1998、1999、2000 Thai Open Source Software Center Ltd.。"
+  },
+  {
+    "key": "fe_team_simple",
+    "zh": "队伍"
+  },
+  {
+    "key": "fe_alleventscompleted_yay",
+    "zh": "你已完成全部战役，成为 SkyDrift 大师！"
+  },
+  {
+    "key": "fe_congratulations_oncomplete",
+    "zh": "可以在多人比赛中一展身手，也可以重玩战役赛事，收集全套徽章和奖牌。"
+  },
+  {
+    "key": "fe_credits_congratulations",
+    "zh": "恭喜！"
+  },
+  {
+    "key": "fe_trial_expired_invitefail",
+    "zh": "试玩已结束，无法加入比赛。"
+  },
+  {
+    "key": "fe_undef",
+    "zh": "未定义"
+  },
+  {
+    "key": "err_mess_migration_timeout",
+    "zh": "连接超时，即将返回多人游戏菜单。"
+  },
+  {
+    "key": "fe_button",
+    "zh": "按键"
+  },
+  {
+    "key": "fe_axis_y",
+    "zh": "Y 轴"
+  },
+  {
+    "key": "fe_axis_x",
+    "zh": "X 轴"
+  },
+  {
+    "key": "fe_axis_z",
+    "zh": "Z 轴"
+  },
+  {
+    "key": "fe_rotaxis_x",
+    "zh": "X 旋转轴"
+  },
+  {
+    "key": "fe_rotaxis_y",
+    "zh": "Y 旋转轴"
+  },
+  {
+    "key": "fe_rotaxis_z",
+    "zh": "Z 旋转轴"
+  },
+  {
+    "key": "fe_slider_x",
+    "zh": "X 滑块"
+  },
+  {
+    "key": "fe_slider_y",
+    "zh": "Y 滑块"
+  },
+  {
+    "key": "fe_input_device",
+    "zh": "输入设备"
+  },
+  {
+    "key": "fe_areyousure",
+    "zh": "确定吗？"
+  }
+]

@@ -1,6 +1,6 @@
 /build/
 /translations/*
-!/translations/example.json
+!/translations/zh-CN.json
 /.skydrift-zh-*
 *.exp
 *.exe
