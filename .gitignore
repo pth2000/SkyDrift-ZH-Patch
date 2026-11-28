@@ -1,0 +1,10 @@
+/build/
+/translations/*
+!/translations/example.json
+/.skydrift-zh-*
+*.exp
+*.exe
+*.dll
+*.bin
+*.zip
+*简体中文词表.json
